@@ -1,0 +1,1040 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>農業部國際組織業務與權責架構（2021–2026）</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f4f6f3; --surface:#ffffff; --surface2:#eef2ec; --ink:#16211a; --muted:#5a6a5f;
+  --line:#d8e0d6; --green:#14532d; --green2:#1d6b3c; --accent:#b7791f; --accent-soft:#f7ecd4;
+  --red:#9c2b2b; --blue:#1e4d6b; --chip:#e6efe4; --shadow:0 10px 30px rgba(20,60,35,.08);
+}
+@media (prefers-color-scheme: dark){
+  :root{ --bg:#101612; --surface:#18201a; --surface2:#1e2a21; --ink:#e8efe8; --muted:#a7b8ab;
+    --line:#2c3a2f; --green:#7fc98f; --green2:#9ad7a9; --accent:#e0aa4e; --accent-soft:#332a18;
+    --red:#e08a8a; --blue:#8fc3e0; --chip:#243528; --shadow:0 10px 30px rgba(0,0,0,.35); }
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} }
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Noto Sans TC",system-ui,-apple-system,"PingFang TC","Microsoft JhengHei",sans-serif;
+  line-height:1.75;font-size:16px;
+  padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+button,select,input,summary{min-height:2.25rem;font:inherit}
+a{color:var(--green2);text-decoration-color:color-mix(in srgb,var(--green2) 45%,transparent);text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:"Noto Serif TC",serif;line-height:1.35;margin:0}
+section{padding:52px 0 8px;scroll-margin-top:64px}
+.sec-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:8px}
+.sec-no{font-family:"Noto Serif TC",serif;font-weight:900;color:var(--accent);font-size:1.05rem;letter-spacing:.12em}
+h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:900}
+.lede{color:var(--muted);max-width:62em;margin:6px 0 22px}
+
+/* hero */
+.hero{background:linear-gradient(160deg,var(--green) 0%,#0d3a20 70%);color:#f2f7f0;padding:54px 0 0}
+@media (prefers-color-scheme: dark){ .hero{background:linear-gradient(160deg,#173d24,#0c2415 70%)} }
+.hero .kicker{letter-spacing:.28em;font-size:.8rem;font-weight:700;color:#cfe6c9;margin:0 0 14px}
+.hero h1{font-size:clamp(2rem,5.6vw,3.4rem);font-weight:900;max-width:16em}
+.hero p.sub{max-width:58em;color:#dcead8;margin:18px 0 8px;font-size:1.02rem}
+.hero .meta{color:#b9d2b2;font-size:.88rem;margin:0 0 30px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(255,255,255,.22);
+  border:1px solid rgba(255,255,255,.22);border-radius:14px;overflow:hidden;margin-bottom:34px}
+.stat{background:rgba(10,40,22,.55);padding:16px 18px}
+.stat b{display:block;font-family:"Noto Serif TC",serif;font-size:1.9rem;line-height:1.15;color:#fff}
+.stat span{font-size:.85rem;color:#cfe0ca}
+@media(max-width:720px){ .stats{grid-template-columns:repeat(2,1fr)} }
+
+/* nav */
+nav.toc{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav.toc .wrap{display:flex;gap:4px;flex-wrap:wrap;padding-top:8px;padding-bottom:8px}
+nav.toc a{flex:0 0 auto;padding:7px 13px;border-radius:999px;color:var(--ink);text-decoration:none;
+  font-size:.92rem;font-weight:500;min-height:36px;display:inline-flex;align-items:center}
+nav.toc a:hover{background:var(--chip)}
+
+/* tables */
+.tbl-wrap{background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);overflow:hidden}
+table{border-collapse:collapse;width:100%;font-size:.94rem}
+th,td{padding:12px 14px;text-align:left;vertical-align:top;border-top:1px solid var(--line)}
+thead th{background:var(--surface2);border-top:none;font-weight:700;white-space:nowrap}
+tbody tr:hover{background:color-mix(in srgb,var(--chip) 45%,transparent)}
+td .biz-name{font-weight:700}
+.pill{display:inline-block;padding:1px 9px;border-radius:999px;background:var(--chip);
+  font-size:.8rem;font-weight:700;white-space:nowrap;margin:1px 2px 1px 0}
+.pill.main{background:var(--green);color:#fff}
+@media (prefers-color-scheme: dark){ .pill.main{color:#0d2415} }
+.pill.exec{background:var(--accent-soft);color:var(--accent)}
+@media(max-width:860px){
+  table.resp thead{display:none}
+  table.resp tr{display:block;padding:10px 4px;border-top:1px solid var(--line)}
+  table.resp tr:first-child{border-top:none}
+  table.resp td{display:block;border-top:none;padding:4px 14px}
+  table.resp td::before{content:attr(data-label);display:block;font-size:.78rem;font-weight:700;
+    color:var(--muted);letter-spacing:.08em}
+  table.resp td:first-child::before{display:none}
+}
+
+/* reading points */
+.points{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+@media(max-width:860px){ .points{grid-template-columns:1fr} }
+.point{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:var(--shadow)}
+.point h3{font-size:1.08rem;margin-bottom:8px}
+.point p{margin:0;color:var(--muted);font-size:.95rem}
+
+/* business sections */
+.biz{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);
+  padding:28px;margin-bottom:20px}
+.biz-head{display:flex;gap:18px;align-items:flex-start;flex-wrap:wrap}
+.biz-num{font-family:"Noto Serif TC",serif;font-weight:900;font-size:2.2rem;color:var(--accent);line-height:1}
+.biz-head h3{font-size:1.45rem;font-weight:900}
+.biz-head .count{color:var(--muted);font-size:.9rem;margin-top:2px}
+.biz-grid{display:grid;grid-template-columns:1fr 1fr;gap:6px 34px;margin-top:16px}
+@media(max-width:760px){ .biz-grid{grid-template-columns:1fr} }
+.biz-grid h4{margin:14px 0 4px;font-size:.85rem;letter-spacing:.14em;color:var(--green2)}
+.biz-grid p,.biz-grid li{font-size:.96rem}
+.biz-grid p{margin:0}
+.biz-grid ul{margin:0;padding-left:1.2em}
+.rep{margin-top:18px;border-top:1px dashed var(--line);padding-top:14px}
+.rep h4{margin:0 0 8px;font-size:.85rem;letter-spacing:.14em;color:var(--green2)}
+.rep ul{margin:0;padding-left:1.2em;font-size:.94rem}
+.rep li{margin:3px 0}
+.rep .d{color:var(--muted);font-variant-numeric:tabular-nums;margin-right:6px}
+
+/* units */
+.units{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+@media(max-width:860px){ .units{grid-template-columns:1fr} }
+.unit{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:var(--shadow)}
+.unit h3{font-size:1.18rem;font-weight:900}
+.unit .alias{color:var(--muted);font-size:.88rem;margin:2px 0 10px}
+.unit p{margin:8px 0;font-size:.95rem}
+.unit .lbl{font-size:.78rem;font-weight:700;letter-spacing:.12em;color:var(--green2);display:block;margin-top:12px}
+.roles{margin:4px 0 0;padding:0;list-style:none;font-size:.92rem}
+.roles li{margin:3px 0}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:.9rem;color:var(--muted);margin:0 0 16px}
+
+/* timeline */
+.filters{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:16px}
+.filters label{font-size:.9rem;font-weight:700;color:var(--muted)}
+select,input[type=search]{background:var(--surface);color:var(--ink);border:1px solid var(--line);
+  border-radius:10px;padding:7px 12px}
+input[type=search]{flex:1 1 200px}
+.seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{background:var(--surface);color:var(--muted);border:none;padding:7px 14px;cursor:pointer;font-weight:700}
+.seg button[aria-pressed=true]{background:var(--green);color:#fff}
+@media (prefers-color-scheme: dark){ .seg button[aria-pressed=true]{color:#0d2415} }
+#resultCount{color:var(--muted);font-size:.92rem;margin:0 0 12px}
+.tl{position:relative;margin:0;padding:0;list-style:none}
+.tl::before{content:"";position:absolute;left:9px;top:8px;bottom:8px;width:2px;background:var(--line)}
+.tl li{position:relative;padding:0 0 22px 36px}
+.tl li::before{content:"";position:absolute;left:2px;top:9px;width:16px;height:16px;border-radius:50%;
+  background:var(--bg);border:3px solid var(--green2)}
+.tl .ev{font-weight:900;color:var(--green2);font-variant-numeric:tabular-nums}
+.tl .evdesc{font-weight:700}
+.tl .title{margin:2px 0;font-size:1.02rem}
+.tl .meta{color:var(--muted);font-size:.9rem}
+.tl .note{color:var(--muted);font-size:.94rem;margin:4px 0 0;max-width:64em}
+.year-band{font-family:"Noto Serif TC",serif;font-weight:900;font-size:1.3rem;margin:26px 0 14px;color:var(--accent)}
+.empty{background:var(--surface);border:1px dashed var(--line);border-radius:14px;padding:28px;text-align:center;color:var(--muted)}
+
+/* calendar */
+.cal td:first-child{font-family:"Noto Serif TC",serif;font-weight:900;font-size:1.05rem;white-space:nowrap;color:var(--green2)}
+.tag{display:inline-block;padding:0 8px;border-radius:6px;font-size:.78rem;font-weight:700;white-space:nowrap}
+.tag.plan{background:var(--chip);color:var(--green2)}
+.tag.watch{background:var(--accent-soft);color:var(--accent)}
+.tag.surge{background:color-mix(in srgb,var(--red) 14%,transparent);color:var(--red)}
+.cal ul{margin:0;padding-left:1.15em}
+.cal li{margin:4px 0}
+
+/* chief section */
+.chief-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:860px){ .chief-grid{grid-template-columns:1fr} }
+.card{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:22px;box-shadow:var(--shadow)}
+.card.wide{grid-column:1/-1}
+.card h3{font-size:1.15rem;font-weight:900;margin-bottom:10px}
+.card ul,.card ol{margin:0;padding-left:1.3em;font-size:.95rem}
+.card li{margin:5px 0}
+.card p{font-size:.95rem;margin:8px 0}
+.warn{background:var(--accent-soft);border-radius:10px;padding:12px 16px;font-size:.92rem;margin:16px 0}
+
+details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:6px 22px;margin-bottom:14px}
+summary{cursor:pointer;font-weight:700;padding:12px 0;display:flex;align-items:center}
+details ul{margin:0 0 16px;padding-left:1.25em;font-size:.95rem}
+details li{margin:6px 0}
+.limits{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:24px;box-shadow:var(--shadow)}
+.limits ul{margin:0;padding-left:1.25em}
+.limits li{margin:7px 0}
+footer{margin-top:60px;border-top:1px solid var(--line);padding:28px 0 44px;color:var(--muted);font-size:.9rem}
+.src{font-size:.88rem;color:var(--muted)}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">農業部・國際組織業務地圖 2021–2026</p>
+    <h1>國際組織業務、相關規定<br>與權責單位</h1>
+    <p class="sub">以 2021–2026 年農業部／農委會及所屬機關新聞稿為線索，歸納國際組織科主要業務架構：WTO 六大業務（22 則新聞稿），加上 APEC 糧食安全與農業技術合作（查得 8 則），以及 APO、AARDO、WOAH 等其他國際組織（查得 10 則；IPPC、Codex 未查得農業部專門新聞稿）。每項業務對應的國際規定與國內法規、由誰主責協辦執行、事件本身發生在什麼時間，並附上全年例行行事曆與國際組織科科長的操作清單。</p>
+    <p class="meta">整理日期：2026 年 12 月 29 日｜期間：2021-01-01 至 2026-12-29（2023-08-01 前為行政院農業委員會，之後為農業部）｜新聞稿逐則核對官方頁面；新聞稿標題、規定名稱與權責單位名稱均附官方超連結（開新分頁）</p>
+    <div class="stats">
+      <div class="stat"><b>22 則</b><span>WTO 相關新聞稿（2021–2026）</span></div>
+      <div class="stat"><b>7 度／12 度</b><span>SPS／TBT 委員會特定貿易關切（至 2023 年 11 月）</span></div>
+      <div class="stat"><b>APEC 每年 8 月</b><span>糧食安全部長會議（2021 第 6 屆至 2026 第 11 屆）；我國為降低糧食損失與浪費引領經濟體</span></div>
+      <div class="stat"><b>第 90 個</b><span>存放<a href="https://www.wto.org/english/docs_e/legal_e/fish_e.htm" target="_blank" rel="noopener">漁業補貼協定</a>接受書的 WTO 會員（2025）</span></div>
+    </div>
+  </div>
+</header>
+
+<nav class="toc" aria-label="本頁目錄">
+  <div class="wrap">
+    <a href="#overview">總覽對照</a>
+    <a href="#business">八大業務</a>
+    <a href="#units">權責單位</a>
+    <a href="#timeline">事件年表</a>
+    <a href="#calendar">例行行事曆</a>
+    <a href="#chief">國際組織科科長視角</a>
+    <a href="#limits">查證限制</a>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<section id="overview">
+  <div class="sec-head"><span class="sec-no">壹</span><h2>總覽：業務 × 規定 × 權責單位</h2></div>
+  <p class="lede">近幾年農業部的國際組織業務可分八大塊：前六塊屬 WTO，第七塊為 APEC，第八塊為 APO、AARDO、WOAH、IPPC、Codex 等其他國際組織。WTO 新聞稿量高度集中在第一塊「出口市場准入與貿易爭端因應」（約 17 則）；APEC 則呈現穩定的年度節奏——每年 8 月糧食安全部長會議幾乎必發稿，主動參與與議題領導（降低糧食損失與浪費引領經濟體、ATCWG 主席）是其主軸。</p>
+  <div class="tbl-wrap">
+  <table class="resp">
+    <thead><tr><th>主要業務</th><th>主責單位</th><th>國際規定／架構</th><th>國內相關規定</th><th>近年新聞稿</th></tr></thead>
+    <tbody>
+      <tr>
+        <td><span class="biz-name">一、出口市場准入與貿易爭端因應</span></td>
+        <td data-label="主責單位"><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a>（原國際處）、<a href="https://www.aphia.gov.tw" target="_blank" rel="noopener">防檢署</a>、<a href="https://www.fa.gov.tw" target="_blank" rel="noopener">漁業署</a></td>
+        <td data-label="WTO 規定"><a href="https://www.wto.org/english/docs_e/legal_e/sps_e.htm" target="_blank" rel="noopener">SPS 協定</a>、<a href="https://www.wto.org/english/docs_e/legal_e/downloads_e/tbt_en.docx" target="_blank" rel="noopener">TBT 協定</a>、<a href="https://www.wto.org/english/docs_e/legal_e/dsu_e.htm" target="_blank" rel="noopener">爭端解決規則與程序瞭解書</a>（<a href="https://www.wto.org/english/docs_e/legal_e/dsu_e.htm" target="_blank" rel="noopener">DSU</a>）</td>
+        <td data-label="國內規定"><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0140001" target="_blank" rel="noopener">植物防疫檢疫法</a>、<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0130003" target="_blank" rel="noopener">動物傳染病防治條例</a>、<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001" target="_blank" rel="noopener">食品安全衛生管理法</a></td>
+        <td data-label="新聞稿">約 17 則（2021–2023 主軸）</td>
+      </tr>
+      <tr>
+        <td><span class="biz-name">二、防檢疫制度與 SPS 能力建構</span></td>
+        <td data-label="主責單位"><a href="https://www.aphia.gov.tw" target="_blank" rel="noopener">防檢署</a></td>
+        <td data-label="WTO 規定"><a href="https://www.wto.org/english/docs_e/legal_e/sps_e.htm" target="_blank" rel="noopener">SPS 協定</a>（科學證據、風險評估、透明化通知）</td>
+        <td data-label="國內規定"><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0140001" target="_blank" rel="noopener">植物防疫檢疫法</a>及<a href="https://law.moj.gov.tw/Law/LawSearchLaw.aspx?TY=04011012" target="_blank" rel="noopener">其施行細則</a>（全國法規資料庫動植物防檢疫目）、<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0130003" target="_blank" rel="noopener">動物傳染病防治條例</a>、<a href="https://www.aphia.gov.tw/ws.php?id=10733" target="_blank" rel="noopener">輸入植物或植物產品檢疫規定</a></td>
+        <td data-label="新聞稿">1 則（2023 研討會）＋月報出席紀錄</td>
+      </tr>
+      <tr>
+        <td><span class="biz-name">三、食品企業註冊等技術性貿易障礙</span></td>
+        <td data-label="主責單位"><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a>（會同經濟部、衛福部）</td>
+        <td data-label="WTO 規定"><a href="https://www.wto.org/english/docs_e/legal_e/downloads_e/tbt_en.docx" target="_blank" rel="noopener">TBT 協定</a>（國民待遇、不得造成不必要貿易障礙、透明化）</td>
+        <td data-label="國內規定"><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001" target="_blank" rel="noopener">食品安全衛生管理法</a>、<a href="http://www.fda.gov.tw/tc/" target="_blank" rel="noopener">食品輸入查驗相關規定</a></td>
+        <td data-label="新聞稿">併入第一類（TBT 關切 12 度）</td>
+      </tr>
+      <tr>
+        <td><span class="biz-name">四、漁業永續與補貼規範</span></td>
+        <td data-label="主責單位"><a href="https://www.fa.gov.tw" target="_blank" rel="noopener">漁業署</a></td>
+        <td data-label="WTO 規定"><a href="https://www.wto.org/english/docs_e/legal_e/fish_e.htm" target="_blank" rel="noopener">漁業補貼協定</a>（2025-09-15 生效）</td>
+        <td data-label="國內規定"><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0050001" target="_blank" rel="noopener">漁業法</a>、<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0050051" target="_blank" rel="noopener">遠洋漁業條例</a>、<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0050037" target="_blank" rel="noopener">投資經營非我國籍漁船管理條例</a></td>
+        <td data-label="新聞稿">1 則（2025 存放接受書）</td>
+      </tr>
+      <tr>
+        <td><span class="biz-name">五、市場開放承諾與產業防衛</span></td>
+        <td data-label="主責單位"><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a></td>
+        <td data-label="WTO 規定"><a href="https://www.wto.org/english/docs_e/legal_e/downloads_e/aoa_en.docx" target="_blank" rel="noopener">農業協定</a>（關稅配額 TRQ、境內支持、出口補貼、特別防衛措施 SSG 第 5 條）、入會減讓表</td>
+        <td data-label="國內規定"><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0350051" target="_blank" rel="noopener">海關進口稅則</a>、<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0350053" target="_blank" rel="noopener">關稅配額實施辦法</a>、<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0020010" target="_blank" rel="noopener">農產品受進口損害救助基金</a>相關法規、<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=J0090004" target="_blank" rel="noopener">貿易法</a></td>
+        <td data-label="新聞稿">1 則（2026 SSG）＋2023 貿易壁壘攻防</td>
+      </tr>
+      <tr>
+        <td><span class="biz-name">六、國際會議參與與農業談判</span></td>
+        <td data-label="主責單位"><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a>（配合<a href="https://www.ey.gov.tw/otn" target="_blank" rel="noopener">經貿談判辦公室</a>、<a href="https://www.mofa.gov.tw/OverseasOffice_Content.aspx?n=168&sms=87&s=168&os=41" target="_blank" rel="noopener">駐 WTO 代表團</a>）</td>
+        <td data-label="WTO 規定">部長會議決議、農業委員會、SPS／TBT 委員會程序</td>
+        <td data-label="國內規定"><a href="https://law.moa.gov.tw/LawContent.aspx?id=GL001621" target="_blank" rel="noopener">農業部處務規程</a>第 12 條（<a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a>職掌）</td>
+        <td data-label="新聞稿">0 則專門新聞稿，僅月報／事紀</td>
+      </tr>
+      <tr>
+        <td><span class="biz-name">七、APEC 糧食安全與農業技術合作</span></td>
+        <td data-label="主責單位"><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a>（會同<a href="https://subsite.mofa.gov.tw/igo/News_Content.aspx?n=F29A02A9D36C47F0" target="_blank" rel="noopener">外交部國際組織司</a>統籌 APEC 整體參與）</td>
+        <td data-label="國際架構">APEC「2030 年糧食安全路徑圖」及行動方案、<a href="https://www.apec.org/what-we-do/som-steering-committee-on-economic-and-technical-cooperation/agricultural-technical-cooperation" target="_blank" rel="noopener">農業技術合作工作小組（ATCWG）</a>、糧食安全政策夥伴（PPFS）、糧食安全部長會議（FSMM）</td>
+        <td data-label="國內規定"><a href="https://law.moa.gov.tw/LawContent.aspx?id=GL001621" target="_blank" rel="noopener">農業部處務規程</a>第 12 條第 1 款（國際組織農業業務之參與、諮商、交流及合作）</td>
+        <td data-label="新聞稿">查得 8 則（2021–2026，FSMM 每年 1 則＋研討會 2 則）</td>
+      </tr>
+      <tr>
+        <td><span class="biz-name">八、其他國際組織（APO／AARDO／WOAH／IPPC／Codex）</span></td>
+        <td data-label="主責單位"><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a>（APO、AARDO）、<a href="https://www.aphia.gov.tw" target="_blank" rel="noopener">防檢署</a>（WOAH、IPPC）、<a href="http://www.fda.gov.tw/tc/" target="_blank" rel="noopener">衛福部食藥署</a>（Codex 食品標準面）</td>
+        <td data-label="國際架構">APO 生產力合作、AARDO 執委會與會員大會、WOAH 陸生動物衛生法典與非疫區認定、<a href="https://www.ippc.int/en/about/overview/" target="_blank" rel="noopener">IPPC</a> 國際植物防疫檢疫措施標準（ISPM）、Codex 食品標準（後三者為 SPS 協定認可之國際標準組織）</td>
+        <td data-label="國內規定"><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0130003" target="_blank" rel="noopener">動物傳染病防治條例</a>、<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0140001" target="_blank" rel="noopener">植物防疫檢疫法</a>、<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001" target="_blank" rel="noopener">食品安全衛生管理法</a></td>
+        <td data-label="新聞稿">查得 10 則（APO 3、AARDO 4、WOAH 3）；IPPC、Codex 未查得農業部專門新聞稿</td>
+      </tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="points">
+    <div class="point"><h3>WTO 攻防、APEC 主場</h3><p>WTO 新聞稿集中在「被動因應」（中國禁令的特定貿易關切攻防）；APEC 則是我方主動領導議題的場域——擔任降低糧食損失與浪費引領經濟體、ATCWG 主席由我國專家擔任（2020 年起，2026–2027 年續任），每年 8 月部長會議穩定發稿。</p></div>
+    <div class="point"><h3>工具層級</h3><p>實際使用的工具停在委員會特定貿易關切與雙邊技術諮商，未進入 <a href="https://www.wto.org/english/docs_e/legal_e/dsu_e.htm" target="_blank" rel="noopener">DSU</a> 爭端解決；SSG、TRQ 等入會承諾工具則轉為雙邊協定（台美對等貿易協定）的談判籌碼。</p></div>
+    <div class="point"><h3>跨部會分工</h3><p>WTO 事務由<a href="https://www.ey.gov.tw/otn" target="_blank" rel="noopener">經貿談判辦公室</a>統籌、<a href="https://www.mofa.gov.tw/OverseasOffice_Content.aspx?n=168&sms=87&s=168&os=41" target="_blank" rel="noopener">駐 WTO 代表團</a>在日內瓦執行，<a href="https://www.moa.gov.tw" target="_blank" rel="noopener">農業部</a>負責農業議題實質，<a href="https://www.trade.gov.tw" target="_blank" rel="noopener">經濟部國際貿易署</a>負責整體貿易政策與通報。</p></div>
+  </div>
+</section>
+
+<section id="business">
+  <div class="sec-head"><span class="sec-no">貳</span><h2>八大業務逐項說明</h2></div>
+  <p class="lede">前六項為 WTO 業務，第七項為 APEC，第八項為其他國際組織。每項業務列出業務內容、國際規定／架構、國內承接法規、權責單位與代表新聞稿。特定貿易關切（STC）本身無法律拘束力，屬公開施壓與紀錄留存；真正有拘束力的是爭端解決裁決。</p>
+
+  <article class="biz" id="biz1">
+    <div class="biz-head"><span class="biz-num">一</span>
+      <div><h3>出口市場准入與貿易爭端因應</h3><div class="count">最大宗・約 17 則新聞稿（2021–2023）</div></div></div>
+    <div class="biz-grid">
+      <div><h4>業務內容</h4><p>中國片面暫停鳳梨、釋迦、蓮霧、柑橘、芒果、石斑魚、白帶魚、竹筴魚等輸銷後，要求技術諮商、在 WTO 委員會提出特定貿易關切、宣示不排除爭端解決，並同步啟動內外銷強化與產業救助。</p></div>
+      <div><h4>WTO 規定</h4><p><a href="https://www.wto.org/english/docs_e/legal_e/sps_e.htm" target="_blank" rel="noopener">SPS 協定</a>要求檢疫措施須有科學證據與風險評估、不得歧視；<a href="https://www.wto.org/english/docs_e/legal_e/downloads_e/tbt_en.docx" target="_blank" rel="noopener">TBT 協定</a>規範註冊、標示等技術規範；<a href="https://www.wto.org/english/docs_e/legal_e/dsu_e.htm" target="_blank" rel="noopener">DSU</a> 為正式爭端程序（諮商→小組→上訴，目前上訴機構停擺）。</p></div>
+      <div><h4>實績</h4><p>SPS 委員會至 2023 年 11 月共 7 度、TBT 委員會共 12 度提出 STC，中方未正面回應；未正式提起爭端解決。</p></div>
+      <div><h4>國內承接・權責</h4><p>出口檢疫把關依<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0140001" target="_blank" rel="noopener">植物防疫檢疫法</a>、<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0130003" target="_blank" rel="noopener">動物傳染病防治條例</a>；受衝擊產業以專案經費與產銷調節因應。<span class="pill main">主責</span><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a> <span class="pill exec">執行</span><a href="https://www.aphia.gov.tw" target="_blank" rel="noopener">防檢署</a>（檢疫技術）、<a href="https://www.fa.gov.tw" target="_blank" rel="noopener">漁業署</a>（水產品）、<a href="https://www.mofa.gov.tw/OverseasOffice_Content.aspx?n=168&amp;sms=87&amp;s=168&amp;os=41" target="_blank" rel="noopener">駐 WTO 代表團</a>（委員會發言）</p></div>
+    </div>
+    <div class="rep"><h4>代表新聞稿</h4><ul>
+      <li><span class="d">2021-09-19</span><a href="https://www.MOA.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=8497" target="_blank" rel="noopener">因應中國大陸片面暫停我國釋迦及蓮霧輸入…並將提 WTO 爭端解決</a></li>
+      <li><span class="d">2021-11-04</span><a href="https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=8546" target="_blank" rel="noopener">我國於 WTO/SPS 委員會對中國提出特定貿易關切（第 81 次例會首度提出）</a></li>
+      <li><span class="d">2022-08-03</span><a href="https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=8765" target="_blank" rel="noopener">針對中國大陸違反國際規範對臺灣柑橘與水產品實施進口禁令</a></li>
+      <li><span class="d">2023-12-22</span><a href="https://www.MOA.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=9301" target="_blank" rel="noopener">已多次於 WTO 提出特定貿易關切（SPS 7 度、TBT 12 度累計）</a></li>
+    </ul></div>
+  </article>
+
+  <article class="biz" id="biz2">
+    <div class="biz-head"><span class="biz-num">二</span>
+      <div><h3>防檢疫制度與 SPS 能力建構</h3><div class="count">1 則新聞稿＋重要措施月報出席紀錄</div></div></div>
+    <div class="biz-grid">
+      <div><h4>業務內容</h4><p>參與 SPS 委員會例會（2024 年第 88、90 次，2025 年第 92、93 次，2026 年第 94 次，見重要措施月報）、辦理 WTO/<a href="https://www.wto.org/english/docs_e/legal_e/sps_e.htm" target="_blank" rel="noopener">SPS 協定</a>國家研討會（2023-12-05，邀 WTO 秘書處官員授課）。</p></div>
+      <div><h4>WTO 規定</h4><p><a href="https://www.wto.org/english/docs_e/legal_e/sps_e.htm" target="_blank" rel="noopener">SPS 協定</a>透明化（通知義務）、調和（以國際標準為基礎）、等效性等原則；MC12 通過 SPS 現代化宣言，啟動工作計畫。</p></div>
+      <div><h4>國內承接</h4><p>輸入檢疫規定、輸出檢疫諮商爭取市場准入（如鳳梨輸紐、豬肉輸新加坡等檢疫諮商成果）。</p></div>
+      <div><h4>權責</h4><p><span class="pill main">主責</span><a href="https://www.aphia.gov.tw" target="_blank" rel="noopener">防檢署</a> <span class="pill">協辦</span><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a>、<a href="http://www.fda.gov.tw/tc/" target="_blank" rel="noopener">食藥署</a>（食品面） <span class="pill exec">執行</span><a href="https://www.mofa.gov.tw/OverseasOffice_Content.aspx?n=168&amp;sms=87&amp;s=168&amp;os=41" target="_blank" rel="noopener">駐 WTO 代表團</a></p></div>
+    </div>
+    <div class="rep"><h4>代表新聞稿</h4><ul>
+      <li><span class="d">2023-12-05</span><a href="https://www.aphia.gov.tw/theme_data.php?theme=NewInfoListWS&id=21162" target="_blank" rel="noopener">防檢署辦理「2023 年 WTO／SPS 協定國家研討會」</a>（少數非爭端性質的 WTO 新聞稿）</li>
+    </ul></div>
+  </article>
+
+  <article class="biz" id="biz3">
+    <div class="biz-head"><span class="biz-num">三</span>
+      <div><h3>食品企業註冊等技術性貿易障礙</h3><div class="count">併入第一類敘事・TBT 關切 12 度</div></div></div>
+    <div class="biz-grid">
+      <div><h4>業務內容</h4><p>中國海關總署 248、249 號令（進口食品境外生產企業註冊，2022-01-01 施行）造成水產品等輸銷卡關，我方會同經濟部、衛福部在 TBT 委員會 12 度提出 STC（2020-02 至 2023-11）。</p></div>
+      <div><h4>WTO 規定</h4><p><a href="https://www.wto.org/english/docs_e/legal_e/downloads_e/tbt_en.docx" target="_blank" rel="noopener">TBT 協定</a>第 2 條（國民待遇、不得造成不必要貿易障礙）、第 10 條透明化。</p></div>
+      <div><h4>國內承接</h4><p>協助業者補件註冊、<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=L0040001" target="_blank" rel="noopener">食品安全衛生管理法</a>下之輸入管理。</p></div>
+      <div><h4>權責</h4><p><span class="pill main">主責</span><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a> <span class="pill">協辦</span><a href="https://www.trade.gov.tw" target="_blank" rel="noopener">經濟部國際貿易署</a>、<a href="http://www.fda.gov.tw/tc/" target="_blank" rel="noopener">衛福部食藥署</a> <span class="pill exec">執行</span><a href="https://www.fa.gov.tw" target="_blank" rel="noopener">漁業署</a>（水產品補件）、<a href="https://www.mofa.gov.tw/OverseasOffice_Content.aspx?n=168&amp;sms=87&amp;s=168&amp;os=41" target="_blank" rel="noopener">駐 WTO 代表團</a></p></div>
+    </div>
+    <div class="rep"><h4>代表新聞稿</h4><ul>
+      <li><span class="d">2022-12-09</span><a href="https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=8896" target="_blank" rel="noopener">水產品輸中註冊暫停輸銷協助程序補件（TBT 已 9 次 STC）</a></li>
+      <li><span class="d">2022-12-14</span><a href="https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=8902" target="_blank" rel="noopener">我國已九度在 WTO/TBT 委員會提出特定貿易關切（經濟部、衛福部、農委會共同）</a></li>
+    </ul></div>
+  </article>
+
+  <article class="biz" id="biz4">
+    <div class="biz-head"><span class="biz-num">四</span>
+      <div><h3>漁業永續與補貼規範</h3><div class="count">1 則新聞稿（2025 存放接受書）</div></div></div>
+    <div class="biz-grid">
+      <div><h4>業務內容</h4><p>參與漁業補貼談判、完成國內審議、存放接受書（2025-02-18 遞交，臺灣為第 90 個存放會員）、後續通報與委員會參與。MC12 通過協定（2022-06-17）、協定生效（2025-09-15）均未查得農業部／漁業署新聞稿。</p></div>
+      <div><h4>WTO 規定</h4><p><a href="https://www.wto.org/english/docs_e/legal_e/fish_e.htm" target="_blank" rel="noopener">漁業補貼協定</a>禁止補貼 IUU（非法、未報告、不受規範）漁業、針對過漁魚群之漁業、無管轄公海捕撈，並課予通報透明義務；第二階段（產能過剩與過度捕撈 OCOF）仍在談判，MC14 決議續談並朝 MC15 提出建議。委員會每年至少開會 2 次，2025-12-09 召開首屆會議。</p></div>
+      <div><h4>國內承接</h4><p>遠洋漁業三法（<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0050051" target="_blank" rel="noopener">遠洋漁業條例</a>、<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0050037" target="_blank" rel="noopener">投資經營非我國籍漁船管理條例</a>、<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0050001" target="_blank" rel="noopener">漁業法</a>部分條文）與 IUU 國家行動計畫，漁業署稱現行政策與協定相符。</p></div>
+      <div><h4>權責</h4><p><span class="pill main">主責</span><a href="https://www.fa.gov.tw" target="_blank" rel="noopener">漁業署</a> <span class="pill">協辦</span><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a>、<a href="https://www.ey.gov.tw/otn" target="_blank" rel="noopener">經貿談判辦公室</a> <span class="pill exec">執行</span><a href="https://www.mofa.gov.tw/OverseasOffice_Content.aspx?n=168&amp;sms=87&amp;s=168&amp;os=41" target="_blank" rel="noopener">駐 WTO 代表團</a>（遞交接受書）</p></div>
+    </div>
+    <div class="rep"><h4>代表新聞稿</h4><ul>
+      <li><span class="d">2025-02-21</span><a href="https://www.fa.gov.tw/view.php?theme=Press_release&subtheme=&id=2097&print=Y" target="_blank" rel="noopener">漁業補貼協定接受書存放 WTO 秘書處　實踐我為漁業永續意向</a></li>
+    </ul></div>
+  </article>
+
+  <article class="biz" id="biz5">
+    <div class="biz-head"><span class="biz-num">五</span>
+      <div><h3>市場開放承諾與產業防衛</h3><div class="count">2023 貿易壁壘攻防＋2026 SSG 新主題</div></div></div>
+    <div class="biz-grid">
+      <div><h4>業務內容</h4><p>管理入會承諾的關稅配額與 SSG、回應中國貿易壁壘調查（2023 年，指我管制 1,066 項中國農產品）、雙邊協定下調整承諾適用（2026 年台美對等貿易協定排除對美 SSG）。</p></div>
+      <div><h4>WTO 規定</h4><p><a href="https://www.wto.org/english/docs_e/legal_e/downloads_e/aoa_en.docx" target="_blank" rel="noopener">農業協定</a>三大支柱——市場進入（關稅化、TRQ）、境內支持（AMS 上限、綠色措施）、出口競爭（出口補貼已於 2015 年奈洛比決議取消）；SSG（第 5 條）對關稅化產品於進口量或價格觸發時加徵額外關稅，不須證明產業損害。臺灣入會爭取 14 項（後加稻米為 15 項）產品適用 SSG。</p></div>
+      <div><h4>國內承接</h4><p><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0350051" target="_blank" rel="noopener">海關進口稅則</a>與<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0350053" target="_blank" rel="noopener">關稅配額實施辦法</a>（財政部主管）、<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0020010" target="_blank" rel="noopener">農產品受進口損害救助基金</a>（國際事務司掌理其法規研擬，見<a href="https://law.moa.gov.tw/LawContent.aspx?id=GL001621" target="_blank" rel="noopener">農業部處務規程</a>第 12 條第 6 款）。</p></div>
+      <div><h4>權責</h4><p><span class="pill main">主責</span><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a> <span class="pill">協辦</span><a href="https://www.ey.gov.tw/otn" target="_blank" rel="noopener">經貿談判辦公室</a>、<a href="https://www.trade.gov.tw" target="_blank" rel="noopener">國際貿易署</a> <span class="pill exec">執行</span><a href="https://web.customs.gov.tw/" target="_blank" rel="noopener">財政部關務署</a>（TRQ 核配、SSG 加徵）</p></div>
+    </div>
+    <div class="rep"><h4>代表新聞稿</h4><ul>
+      <li><span class="d">2023-04-12</span><a href="https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=9012" target="_blank" rel="noopener">考量我國農民利益和農產品防檢疫及安全 保留部分項目進口</a></li>
+      <li><span class="d">2023-12-16</span><a href="https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=9293" target="_blank" rel="noopener">（澄清稿）嚴正駁斥逾 800 多項農產品受中國貿易壁壘調查影響</a></li>
+      <li><span class="d">2026-04-02</span><a href="https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10099" target="_blank" rel="noopener">台美對等貿易協定對美國農產品排除課徵 SSG 關稅不會影響我產業發展</a></li>
+    </ul></div>
+  </article>
+
+  <article class="biz" id="biz6">
+    <div class="biz-head"><span class="biz-num">六</span>
+      <div><h3>國際會議參與與農業談判</h3><div class="count">0 則專門新聞稿，僅月報／事紀</div></div></div>
+    <div class="biz-grid">
+      <div><h4>業務內容</h4><p>派員出席部長會議（MC12 2022、MC13 2024；MC14 2026 我國代表團因主辦國證件國籍欄列示問題被迫缺席）、農業委員會與農業談判、糧食安全議題。主談判由行政院經貿談判辦公室主導，農業部派員參與並維護農業立場。</p></div>
+      <div><h4>WTO 規定</h4><p>部長會議決議與宣言（如 MC12 糧食危機緊急因應宣言、WFP 糧食採購豁免出口限制決議）；農業談判未完成議題包括境內支持削減、公共儲糧、SSM 等。</p></div>
+      <div><h4>國內承接</h4><p><a href="https://law.moa.gov.tw/LawContent.aspx?id=GL001621" target="_blank" rel="noopener">農業部處務規程</a>第 12 條明定國際事務司掌理國際組織農業業務之參與、諮商、交流及合作，及雙邊與區域貿易協定農業議題談判。</p></div>
+      <div><h4>權責・新聞稿特徵</h4><p><span class="pill main">主責</span><a href="https://www.ey.gov.tw/otn" target="_blank" rel="noopener">經貿談判辦公室</a>（統籌） <span class="pill">協辦</span><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a> <span class="pill exec">執行</span><a href="https://www.mofa.gov.tw/OverseasOffice_Content.aspx?n=168&amp;sms=87&amp;s=168&amp;os=41" target="_blank" rel="noopener">駐 WTO 代表團</a>。此業務幾乎不發<a href="https://www.moa.gov.tw" target="_blank" rel="noopener">農業部</a>新聞稿，對外發布由<a href="https://www.ey.gov.tw/otn" target="_blank" rel="noopener">經貿談判辦公室</a>負責。</p></div>
+    </div>
+    <div class="rep"><h4>非新聞稿紀錄（示例）</h4><ul>
+      <li><span class="d">2024-02</span><a href="https://www.MOA.gov.tw/ws.php?id=2515299" target="_blank" rel="noopener">113 年 2 月份重要措施（出席 MC13，參與漁業補貼談判、農業談判及 SPS 宣言討論）</a></li>
+      <li><span class="d">2024-02-24</span><a href="https://www.ey.gov.tw/otn/DF463B6AFEAEF48F" target="_blank" rel="noopener">經貿談判辦公室 MC13 組團新聞稿</a></li>
+    </ul></div>
+  </article>
+
+  <article class="biz" id="biz7">
+    <div class="biz-head"><span class="biz-num">七</span>
+      <div><h3>APEC 糧食安全與農業技術合作</h3><div class="count">查得 8 則新聞稿（2021–2026）・每年 8 月糧食安全部長會議</div></div></div>
+    <div class="biz-grid">
+      <div><h4>業務內容</h4><p>出席每年 8 月舉行的 APEC 糧食安全部長會議（FSMM：第 6 屆 2021 紐西蘭主辦視訊、第 7 屆 2022 泰國視訊、第 8 屆 2023 美國西雅圖、第 9 屆 2024 秘魯特魯希略、第 10 屆 2025 韓國仁川、第 11 屆 2026 中國大陸杭州）；參與 <a href="https://www.apec.org/what-we-do/som-steering-committee-on-economic-and-technical-cooperation/agricultural-technical-cooperation" target="_blank" rel="noopener">農業技術合作工作小組（ATCWG）</a>年會（通常與 FSMM 同期，2025 年第 29 屆於 8 月 4 日仁川舉行）與糧食安全政策夥伴（PPFS）會議（SOM1 期間及 FSMM 前）；主辦降低糧食損失與浪費（FLW）研討會（2023、2025 年在臺舉行，獲 APEC 經費補助）。我國自 2021 年擔任「2030 年糧食安全路徑圖」降低糧食損失與浪費行動方案引領經濟體（lead economy），ATCWG 主席（Lead Shepherd）張淑賢博士 2020 年獲選、多次連任，2026–2027 年續任。</p></div>
+      <div><h4>國際架構</h4><p>APEC 為非拘束性諮商論壇，成果以部長聲明、路徑圖與行動方案呈現（如 2024 年「特魯希略原則」、2023 年永續農糧體系原則）；PPFS 為糧食安全政策主要機制，向資深官員會議（SOM）報告；ATCWG 負責農業技術合作與能力建構專案。與 WTO 不同，APEC 不處理貿易爭端，價值在議題領導、雙邊會談與技術合作網絡。</p></div>
+      <div><h4>國內承接</h4><p>智慧農業、食農教育法、糧食安全數位資訊平臺、淨零排放等國內政策成果的對外分享；研討會成果回饋國內降低糧損政策。部長／次長率團出席並與各經濟體團長雙邊會談（檢疫准入、農業合作）。</p></div>
+      <div><h4>權責</h4><p><span class="pill main">主責</span><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a>（農業議題與 FSMM／ATCWG／PPFS 出席） <span class="pill">協辦</span><a href="https://subsite.mofa.gov.tw/igo/News_Content.aspx?n=F29A02A9D36C47F0" target="_blank" rel="noopener">外交部國際組織司</a>（APEC 整體統籌、資深官員）、<a href="https://www.fa.gov.tw" target="_blank" rel="noopener">漁業署</a>（海洋與漁業工作小組 OFWG） <span class="pill exec">執行</span>農業試驗所等所屬機關（技術分享）、駐外館處</p></div>
+    </div>
+    <div class="rep"><h4>代表新聞稿（全清單見年表節）</h4><ul>
+      <li><span class="d">2021-08-19</span><a href="https://ncsd.ndc.gov.tw/Fore/News_detail/5a64214e-fbfa-40ec-a179-9800e9e68c7b" target="_blank" rel="noopener">農委會陳吉仲主委出席 APEC 第 6 屆糧食安全部長視訊會議</a></li>
+      <li><span class="d">2024-08-19</span><a href="https://ncsd.ndc.gov.tw/Fore/News_detail/6f64a258-d391-41ff-b012-6a4e671ce733" target="_blank" rel="noopener">農業部次長胡忠一率團赴秘魯參加 2024 年 APEC 糧食安全部長會議</a></li>
+      <li><span class="d">2025-08-10</span><a href="https://www.moa.gov.tw/theme_data.php?theme=news&amp;sub_theme=agri&amp;id=9859" target="_blank" rel="noopener">我國出席 APEC 第 10 屆「糧食安全部長會議」分享 AI 智慧農業推動成果</a></li>
+      <li><span class="d">2026-08-26</span><a href="https://www.moa.gov.tw/theme_data.php?theme=news&amp;sub_theme=agri&amp;id=10255" target="_blank" rel="noopener">臺灣在 APEC 分享智慧農業 2.0 成果 以 AI 科技強化區域糧食安全韌性</a></li>
+    </ul></div>
+  </article>
+
+  <article class="biz" id="biz8">
+    <div class="biz-head"><span class="biz-num">八</span>
+      <div><h3>其他國際組織：APO、AARDO、WOAH、IPPC、Codex</h3><div class="count">查得 10 則新聞稿（APO 3、AARDO 4、WOAH 3）；IPPC、Codex 未查得專門新聞稿</div></div></div>
+    <div class="biz-grid">
+      <div><h4>業務內容</h4><p><strong>APO（亞洲生產力組織）</strong>：我國為創始會員，每年在臺合辦 1–2 場農業研習會（2024 蔬菜種植創新技術、2025 永續智慧水產養殖、2026 淨零循環農業科技）。<strong>AARDO（亞非農村發展組織）</strong>：1968 年加入，擔任執行委員（2021、2025 年連任）與主體基金管理委員，每年邀請會員國高階官員來臺研習。<strong>WOAH（世界動物衛生組織）</strong>：非疫區認定申請與年會（2025 年獲豬瘟非疫國、成為亞洲唯一三大豬病非疫國；2026 年恢復非洲豬瘟非疫地位）。<strong>IPPC／Codex</strong>：國際植物檢疫標準（ISPM）與食品標準的追蹤與國內轉化，屬標準組織業務，未查得農業部專門新聞稿。</p></div>
+      <div><h4>國際規定／架構</h4><p>WOAH 陸生動物衛生法典為非疫區認定依據；<a href="https://www.ippc.int/en/about/overview/" target="_blank" rel="noopener">IPPC</a> 制定 ISPM、Codex 制定食品標準，與 WOAH 同為 <a href="https://www.wto.org/english/docs_e/legal_e/sps_e.htm" target="_blank" rel="noopener">SPS 協定</a>認可的國際標準組織（「三姐妹」），其標準是 WTO 檢疫措施的科學依據。APO、AARDO 為能力建構與技術合作平台，成果以研習與計畫呈現。</p></div>
+      <div><h4>國內承接</h4><p>WOAH 認定直接牽動畜產品外銷市場准入（豬肉輸日、新加坡等）；IPPC 標準落實於輸入植物檢疫規定（如木質包裝材 ISPM 15）；Codex 標準為農藥殘留容許量等食品衛生標準的參據；APO／AARDO 研習為智慧農業與永續農業經驗輸出。</p></div>
+      <div><h4>權責</h4><p><span class="pill main">主責</span><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a>（APO、AARDO）、<a href="https://www.aphia.gov.tw" target="_blank" rel="noopener">防檢署</a>（WOAH、IPPC，首席獸醫官為常務次長） <span class="pill">協辦</span><a href="http://www.fda.gov.tw/tc/" target="_blank" rel="noopener">衛福部食藥署</a>（Codex）、<a href="https://subsite.mofa.gov.tw/igo/News_Content.aspx?n=F29A02A9D36C47F0" target="_blank" rel="noopener">外交部國際組織司</a>（會籍與代表團） <span class="pill exec">執行</span>所屬試驗改良場所（研習參訪）</p></div>
+    </div>
+    <div class="rep"><h4>代表新聞稿（全清單見年表節）</h4><ul>
+      <li><span class="d">2025-02-25</span><a href="https://kmweb.moa.gov.tw/theme_data.php?theme=news&amp;sub_theme=attention&amp;id=90043" target="_blank" rel="noopener">我國三次連任亞非農村發展組織（AARDO）執行委員國</a></li>
+      <li><span class="d">2025-05-29</span><a href="https://www.moa.gov.tw/theme_data.php?theme=news&amp;sub_theme=agri&amp;id=9783" target="_blank" rel="noopener">我國獲世界動物衛生組織（WOAH）認定為豬瘟非疫國，成為亞洲唯一三大豬病非疫國</a></li>
+      <li><span class="d">2025-06-03</span><a href="https://www.moa.gov.tw/theme_data.php?theme=news&amp;sub_theme=agri&amp;id=9787" target="_blank" rel="noopener">我國與亞洲生產力組織（APO）共同辦理「APO 永續智慧水產養殖研習會」</a></li>
+      <li><span class="d">2026-04-06</span><a href="https://www.moa.gov.tw/theme_data.php?theme=news&amp;sub_theme=agri&amp;id=10105" target="_blank" rel="noopener">非洲豬瘟防疫成果再獲肯定 臺灣重返亞洲唯一三大豬病非疫國（WOAH 核可恢復非疫）</a></li>
+    </ul></div>
+  </article>
+</section>
+
+<section id="units">
+  <div class="sec-head"><span class="sec-no">參</span><h2>相關權責單位一覽</h2></div>
+  <p class="lede">九個單位在八大業務中的角色分工。角色標示為依新聞稿實績與職掌歸納的整理判斷，正式分工仍以各機關組織法規與分層負責明細表為準。</p>
+  <p class="legend"><span><span class="pill main">主責</span> 政策與對外立場主導</span><span><span class="pill">協辦</span> 提供專業意見、共同發稿或談判支援</span><span><span class="pill exec">執行</span> 委員會發言、檢疫把關、核配課徵等落地作業</span></p>
+
+  <div class="units">
+    <article class="unit">
+      <h3><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">農業部國際事務司</a></h3>
+      <p class="alias">原農委會國際處，2023-08-01 改制｜分設國際組織科、國際合作科、貿易管理科、國際行銷科</p>
+      <ul class="roles">
+        <li><span class="pill main">主責</span> 一、出口市場准入與爭端因應；三、技術性貿易障礙；五、市場開放承諾</li>
+        <li><span class="pill">協辦</span> 二、SPS 能力建構；四、漁業補貼；六、會議與談判（農業立場）</li>
+        <li><span class="pill main">主責</span> 七、APEC 糧食安全與農業技術合作；八、APO／AARDO</li>
+      </ul>
+      <span class="lbl">職掌依據</span>
+      <p><a href="https://law.moa.gov.tw/LawContent.aspx?id=GL001621" target="_blank" rel="noopener">農業部處務規程</a>第 12 條：國際組織農業業務之參與、諮商、交流及合作（第 1 款）；農產品進出口貿易政策（第 4 款）；雙邊與區域貿易協定農業議題談判（第 5 款）；<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0020010" target="_blank" rel="noopener">農產品受進口損害救助基金</a>法規（第 6 款）。</p>
+      <span class="lbl">對應 WTO 場域</span>
+      <p>農業委員會與農業談判、SPS／TBT 委員會（農業面立場）、WTO 部長會議農業議題；APEC FSMM／ATCWG／PPFS；APO、AARDO 年會與研習。</p>
+      <p class="src"><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司職掌（農業部官網）</a>・<a href="https://law.moa.gov.tw/LawContent.aspx?id=GL001621" target="_blank" rel="noopener">農業部處務規程</a></p>
+    </article>
+
+    <article class="unit">
+      <h3><a href="https://www.aphia.gov.tw" target="_blank" rel="noopener">農業部動植物防疫檢疫署</a></h3>
+      <p class="alias">原農委會動植物防疫檢疫局（防檢局），2023-08-01 改制</p>
+      <ul class="roles">
+        <li><span class="pill main">主責</span> 二、防檢疫制度與 SPS 能力建構</li>
+        <li><span class="pill exec">執行</span> 一、爭端因應的檢疫技術面（科學證據、風險評估、技術諮商）</li>
+        <li><span class="pill">協辦</span> 三、食品註冊涉及檢疫部分</li>
+        <li><span class="pill main">主責</span> 八、WOAH 非疫區認定與 IPPC 植物檢疫標準</li>
+      </ul>
+      <span class="lbl">職掌依據</span>
+      <p><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0000052" target="_blank" rel="noopener">農業部動植物防疫檢疫署組織法</a>第 2 條：動植物防疫檢疫政策法規、疫情監控與風險分析、國際諮商與糾紛處理、輸出入檢疫證明文件簽發。2021–2022 年多則 SPS 新聞稿即由防檢局發布。</p>
+      <span class="lbl">對應 WTO 場域</span>
+      <p>SPS 委員會（技術主體）、SPS 通知與查詢窗口相關業務。</p>
+      <p class="src"><a href="https://www.aphia.gov.tw/ws.php?id=7085" target="_blank" rel="noopener">防檢署組織介紹與掌理事項</a></p>
+    </article>
+
+    <article class="unit">
+      <h3><a href="https://www.fa.gov.tw" target="_blank" rel="noopener">農業部漁業署</a></h3>
+      <p class="alias">農業部所屬機關，企劃組掌理國際漁業經貿業務</p>
+      <ul class="roles">
+        <li><span class="pill main">主責</span> 四、漁業永續與補貼規範</li>
+        <li><span class="pill exec">執行</span> 一、水產品禁令因應；三、水產品輸中註冊補件協助</li>
+      </ul>
+      <span class="lbl">職掌依據</span>
+      <p><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0000051" target="_blank" rel="noopener">農業部漁業署組織法</a>第 2 條：國際漁業事務與漁業涉外事務、漁業資源養護管理、水產品行銷與安全；<a href="https://www.fa.gov.tw/view.php?theme=AgencyAct_LAW&subtheme&id=6" target="_blank" rel="noopener">漁業署處務規程</a>第 5 條企劃組掌理國際漁業經貿業務之策劃、協調及處理。</p>
+      <span class="lbl">對應 WTO 場域</span>
+      <p>漁業補貼委員會與第二階段談判、SPS／TBT 委員會（水產品面）。</p>
+      <p class="src"><a href="https://www.fa.gov.tw/view.php?theme=AgencyAct_LAW&subtheme&id=6" target="_blank" rel="noopener">漁業署處務規程</a>・<a href="https://www.moa.gov.tw/ws.php?id=2514353" target="_blank" rel="noopener">漁業署職掌（農業部官網）</a></p>
+    </article>
+
+    <article class="unit">
+      <h3><a href="https://www.ey.gov.tw/otn" target="_blank" rel="noopener">行政院經貿談判辦公室</a></h3>
+      <p class="alias">行政院任務編組，2016 年提升至行政院層級，統籌對外經貿談判</p>
+      <ul class="roles">
+        <li><span class="pill main">主責</span> 六、國際會議參與與農業談判（整體談判統籌）</li>
+        <li><span class="pill">協辦</span> 一、爭端因應策略；四、漁業補貼談判；五、市場開放與雙邊協定</li>
+      </ul>
+      <span class="lbl">職掌依據</span>
+      <p><a href="https://www.ey.gov.tw/otn" target="_blank" rel="noopener">行政院經貿談判辦公室設置要點</a>（見經貿談判辦公室官網「設置要點」）：國際經貿談判之統籌規劃及執行、對外經貿合作統籌協調、國內調整事項政策協調。部長會議組團與對外發布由其負責（如 2024 年 MC13 組團新聞稿）。</p>
+      <span class="lbl">對應 WTO 場域</span>
+      <p>部長會議、總理事會、農業談判（特別會議）整體立場統籌。</p>
+      <p class="src"><a href="https://www.ey.gov.tw/otn/DF463B6AFEAEF48F" target="_blank" rel="noopener">經貿談判辦公室 MC13 組團新聞稿（2024-02-24）</a></p>
+    </article>
+
+    <article class="unit">
+      <h3><a href="https://www.mofa.gov.tw/OverseasOffice_Content.aspx?n=168&sms=87&s=168&os=41" target="_blank" rel="noopener">中華民國常駐 WTO 代表團</a></h3>
+      <p class="alias">駐日內瓦，主管機關為外交部，經貿業務受經濟部指揮監督；團員來自外交、經濟、財政、農業等部會</p>
+      <ul class="roles">
+        <li><span class="pill exec">執行</span> 一、三、四、六：在委員會提出 STC 與發言、遞交接受書、日常諮商與情資回報</li>
+      </ul>
+      <span class="lbl">職掌依據</span>
+      <p>辦理 WTO 相關事宜之駐外代表機構；各部會得派員在代表團內辦理主管業務。新聞稿所載「駐 WTO 代表羅昌發於 SPS 委員會提出關切」「遞交<a href="https://www.wto.org/english/docs_e/legal_e/fish_e.htm" target="_blank" rel="noopener">漁業補貼協定</a>接受書」均由代表團執行。</p>
+      <span class="lbl">對應 WTO 場域</span>
+      <p>SPS／TBT／農業／漁業補貼各委員會、爭端解決機構、部長會議現場。</p>
+      <p class="src"><a href="https://www.mofa.gov.tw/OverseasOffice_Content.aspx?n=168&sms=87&s=168&os=41" target="_blank" rel="noopener">外交部駐外館處頁：常駐 WTO 代表團</a></p>
+    </article>
+
+    <article class="unit">
+      <h3><a href="https://www.trade.gov.tw" target="_blank" rel="noopener">經濟部國際貿易署</a></h3>
+      <p class="alias">原國際貿易局，2023 年改制為署</p>
+      <ul class="roles">
+        <li><span class="pill">協辦</span> 一、三、五、六：整體貿易政策、貿易障礙調查排除、爭端案件處理、WTO 通報彙整</li>
+      </ul>
+      <span class="lbl">職掌依據</span>
+      <p><a href="https://law.moea.gov.tw/LawContent.aspx?media=print&id=GL001445" target="_blank" rel="noopener">經濟部國際貿易署組織法</a>第 2 條：國際貿易政策規劃、參與國際經貿組織、貿易障礙之調查與排除及爭端案件之處理、貨品輸出入管理。2025 年<a href="https://www.wto.org/english/docs_e/legal_e/fish_e.htm" target="_blank" rel="noopener">漁業補貼協定</a>生效訊息即由貿易署發布。</p>
+      <span class="lbl">對應 WTO 場域</span>
+      <p>貨品貿易理事會、TBT 委員會（整體面）、貿易政策檢討、通知彙整。</p>
+      <p class="src"><a href="https://law.moea.gov.tw/LawContent.aspx?media=print&id=GL001445" target="_blank" rel="noopener">經濟部國際貿易署組織法</a>・<a href="https://www.trade.gov.tw/Pages/Detail.aspx?nodeid=4445&pid=806168" target="_blank" rel="noopener">漁業補貼協定生效訊息（2025-09-15）</a></p>
+    </article>
+
+    <article class="unit">
+      <h3><a href="http://www.fda.gov.tw/tc/" target="_blank" rel="noopener">衛生福利部食品藥物管理署</a></h3>
+      <p class="alias">食品安全管理主管機關</p>
+      <ul class="roles">
+        <li><span class="pill">協辦</span> 三、食品企業註冊（與經濟部、農業部共同在 TBT 提出關切）；二、SPS 食品面；八、Codex 食品標準國內轉化</li>
+        <li><span class="pill exec">執行</span> 食品輸入查驗與業者輔導</li>
+      </ul>
+      <span class="lbl">職掌依據</span>
+      <p><a href="https://law.moj.gov.tw/LawClass/FilesType.aspx?DataId=L0000054&md=m" target="_blank" rel="noopener">衛生福利部食品藥物管理署組織法</a>第 2 條：食品管理政策與法規、業者生產流程管理與輸入查（檢）驗、國際合作及境外管理作業。</p>
+      <span class="lbl">對應 WTO 場域</span>
+      <p>TBT／SPS 委員會（食品安全與標示面）。</p>
+      <p class="src"><a href="https://law.moj.gov.tw/LawClass/FilesType.aspx?DataId=L0000054&md=m" target="_blank" rel="noopener">食藥署組織法（全國法規資料庫）</a></p>
+    </article>
+
+    <article class="unit">
+      <h3><a href="https://web.customs.gov.tw/" target="_blank" rel="noopener">財政部關務署</a></h3>
+      <p class="alias">關稅與通關主管機關，關稅配額核配由財政部辦理（得委任或委託）</p>
+      <ul class="roles">
+        <li><span class="pill exec">執行</span> 五、市場開放承諾：TRQ 年度核配公告與配額證明、SSG 累積進口量監測與額外關稅加徵</li>
+      </ul>
+      <span class="lbl">職掌依據</span>
+      <p><a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0350001" target="_blank" rel="noopener">關稅法</a>與<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0350053" target="_blank" rel="noopener">關稅配額實施辦法</a>（第 3 條核配由財政部為之；第 5 條事先核配應於開始申請分配日 60 日前公告）；<a href="https://law-out.mof.gov.tw/LawContent.aspx?id=GL011717" target="_blank" rel="noopener">農產品課徵額外關稅注意事項</a>（SSG 15 項貨品、累積量達基準 90% 時查核、加徵原稅額 33.3%、課徵至當年 12 月 31 日）。</p>
+      <span class="lbl">對應 WTO 場域</span>
+      <p><a href="https://www.wto.org/english/docs_e/legal_e/downloads_e/aoa_en.docx" target="_blank" rel="noopener">農業協定</a>市場進入承諾的國內執行端（TRQ、SSG）。</p>
+      <p class="src"><a href="https://web.customs.gov.tw/singlehtml/1207?cntId=cus1_93399_1207" target="_blank" rel="noopener">關務署：取得關稅配額及其手續</a>・<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?media=print&pcode=G0350053" target="_blank" rel="noopener">關稅配額實施辦法</a></p>
+    </article>
+
+    <article class="unit">
+      <h3><a href="https://subsite.mofa.gov.tw/igo/News_Content.aspx?n=F29A02A9D36C47F0" target="_blank" rel="noopener">外交部國際組織司</a></h3>
+      <p class="alias">APEC 整體參與統籌（我國 APEC 資深官員由國際組織司司長擔任）、政府間國際組織參與協調</p>
+      <ul class="roles">
+        <li><span class="pill">協辦</span> 七、APEC：策略小組跨部會會議、資深官員會議（SOM）、領袖會議幕僚</li>
+        <li><span class="pill">協辦</span> 八、AARDO／WOAH 等組織會籍維護與代表團組團</li>
+      </ul>
+      <span class="lbl">職掌依據</span>
+      <p>外交部處務規程：國際組織司掌理政府間國際組織、多邊機制之參與、觀察及研析，與我國參與權益維護；每年初召開「參與 APEC 策略小組」跨部會會議（2026 年 1 月第 35 次）。</p>
+      <span class="lbl">對應國際場域</span>
+      <p>APEC SOM、經濟領袖會議（AELM）、雙部長會議；各國際組織年會代表團。</p>
+      <p class="src"><a href="https://subsite.mofa.gov.tw/igo/News_Content.aspx?n=F29A02A9D36C47F0" target="_blank" rel="noopener">外交部參與國際組織專區</a></p>
+    </article>
+  </div>
+</section>
+
+<section id="timeline">
+  <div class="sec-head"><span class="sec-no">肆</span><h2>新聞稿事件年表（WTO 22 則＋APEC 與其他組織 18 則）</h2></div>
+  <p class="lede">每則同時標示<strong>事件時間</strong>（禁令生效、例會日期、存放接受書等）與<strong>新聞稿發布日期</strong>；兩者不同時並列顯示。可切換依事件時間或發布日期排序，並依年份、業務篩選。年份分布：2021 年 3 則、2022 年 8 則、2023 年 9 則、2024 年 0 則、2025 年 1 則、2026 年 1 則。</p>
+
+  <div class="filters">
+    <span class="seg" role="group" aria-label="排序方式">
+      <button type="button" id="sortEvent" aria-pressed="true">依事件時間</button>
+      <button type="button" id="sortPub" aria-pressed="false">依發布日期</button>
+    </span>
+    <label for="yearSel">年份</label>
+    <select id="yearSel">
+      <option value="">全部</option><option>2021</option><option>2022</option><option>2023</option>
+      <option>2024</option><option>2025</option><option>2026</option>
+    </select>
+    <label for="bizSel">業務</label>
+    <select id="bizSel">
+      <option value="">全部業務</option>
+      <option value="1">一、爭端因應</option><option value="2">二、SPS 能力建構</option>
+      <option value="3">三、技術性障礙</option><option value="4">四、漁業補貼</option>
+      <option value="5">五、市場開放承諾</option><option value="6">六、會議與談判</option>
+    </select>
+    <input type="search" id="q" placeholder="搜尋標題、機關、事件（如：芒果、STC、SSG）" aria-label="搜尋新聞稿">
+  </div>
+  <p id="resultCount" aria-live="polite"></p>
+  <div id="tlBox"></div>
+
+  <h3 style="margin:36px 0 14px;font-size:1.25rem">邊界案例與非新聞稿紀錄（不計入 22 則）</h3>
+  <details>
+    <summary>邊界案例 4 則（與貿易爭端有關，但原文未提 WTO 或僅一句帶過）</summary>
+    <ul>
+      <li><strong>2024-09-19</strong>「<a href="https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=9530" target="_blank" rel="noopener">農業部：損失有限影響可控，將持續拓展高端市場</a>」（國際事務司）：回應中國停止 34 項農產品零關稅，官方稿原文未提 WTO；同日部長受訪呼籲兩岸貿易回到 WTO 架構協商。</li>
+      <li><strong>2021-02-26</strong>「<a href="https://www.MOA.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=8339" target="_blank" rel="noopener">針對中國大陸 3 月 1 日起暫停臺灣鳳梨輸入相關因應措施</a>」（防檢局）：稱符合國際規範、要求取消禁令，未出現 WTO 字樣。事件時間：鳳梨禁令 2021-03-01 生效。</li>
+      <li><strong>2021-11-10</strong>「<a href="https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=8552" target="_blank" rel="noopener">臺灣與加拿大舉行第 14 屆農業合作會議</a>」（農委會國際處）：僅一句提及討論 WTO 農業議題。</li>
+      <li><strong>2026-04-11</strong>「<a href="https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10110" target="_blank" rel="noopener">農業部協助農民與業者開拓多元外銷市場 呼籲中國依循國際貿易規範與科學原則恢復我國農產品輸入</a>」：全文未提 WTO。</li>
+    </ul>
+  </details>
+  <details>
+    <summary>非新聞稿的官方紀錄（月報、事紀、附件、其他部會發布）</summary>
+    <ul>
+      <li><strong>重要措施月報</strong>：<a href="https://www.MOA.gov.tw/ws.php?id=2513182" target="_blank" rel="noopener">111 年 3 月重要措施（視訊參加 SPS 第 82 次例會）</a>；<a href="https://www.MOA.gov.tw/ws.php?id=2515299" target="_blank" rel="noopener">113 年 2 月重要措施（2024-02-26～29 出席 MC13）</a>；<a href="https://www.MOA.gov.tw/ws.php?id=2515407" target="_blank" rel="noopener">113 年 3 月重要措施（SPS 第 88 次）</a>；<a href="https://www.MOA.gov.tw/ws.php?id=2515899" target="_blank" rel="noopener">113 年 11 月重要措施（SPS 第 90 次）</a>；<a href="https://www.moa.gov.tw/ws.php?id=2517092" target="_blank" rel="noopener">115 年 3 月重要措施（2026 年 SPS 第 94 次，未載 MC14）</a>。</li>
+      <li><strong>年度重要事紀</strong>：<a href="https://www.moa.gov.tw/ws.php?id=2517129" target="_blank" rel="noopener">2024 年重要事紀</a>載出席 MC13。</li>
+      <li><strong>附件／發言摘要</strong>：<a href="https://www.MOA.gov.tw/redirect_files.php?id=46322" target="_blank" rel="noopener">我國於 TBT 委員會針對中國食品企業註冊規定提出 STC（編號 ID611）發言摘要</a>，為 2022-12-14 新聞稿附件。</li>
+      <li><strong>專文</strong>：水產試驗所「<a href="https://www.tfrin.gov.tw/theme_data.php?theme=epaper_data&sub_theme=E&id=555" target="_blank" rel="noopener">WTO 漁業補貼協定正式生效</a>」特別報導（非漁業署新聞稿，發布日期未查得）。</li>
+      <li><strong>其他部會發布</strong>：<a href="https://n.yam.com/Article/20220617844638" target="_blank" rel="noopener">2022-06-17「WTO 第 12 屆部長會議通過對糧食危機之緊急因應部長宣言」</a>中央社訊息服務稿未標供稿機關，不能歸為農委會發布；<a href="https://www.ey.gov.tw/Page/9277F759E41CCD91/f340e734-9033-4989-a2be-7119d50d1dad" target="_blank" rel="noopener">行政院 2023-04-06 通過漁業補貼協定修正議定書新聞稿</a>；<a href="https://www.ey.gov.tw/otn/DF463B6AFEAEF48F" target="_blank" rel="noopener">經貿談判辦公室 2024-02-24 MC13 組團新聞稿</a>；<a href="https://www.trade.gov.tw/Pages/Detail.aspx?nodeid=4445&pid=806168" target="_blank" rel="noopener">經濟部國際貿易署 2025-09-15 漁業補貼協定生效訊息</a>。</li>
+      <li><strong>農業知識入口網編譯報導</strong>（台灣 WTO 農業研究中心供稿，非機關新聞稿）：如 2021-03-08「WTO 農業談判陷入混亂局面」、2021-10-26「MC12 將至…仍存歧見」（原文連結未查得，故未附連結）。</li>
+    </ul>
+  </details>
+
+  <h3 style="margin:36px 0 14px;font-size:1.25rem">APEC 與其他國際組織新聞稿（2021–2026 查得 18 則）</h3>
+  <p class="lede">逐則標示發布日期、事件時間、發布機關與官方連結；部分農業部原稿未被搜尋索引，連結為行政院國家永續發展委員會、農業知識入口網或中央社訊息平台轉載之農業部稿（已註明）。未查得者不列入，見查證限制。</p>
+  <details open>
+    <summary>APEC（8 則）：糧食安全部長會議每年 8 月、降低糧損研討會</summary>
+    <ul>
+      <li><strong>2021-08-19 發布／事件同日</strong>（農委會）「<a href="https://ncsd.ndc.gov.tw/Fore/News_detail/5a64214e-fbfa-40ec-a179-9800e9e68c7b" target="_blank" rel="noopener">農委會陳吉仲主委出席 APEC 第 6 屆糧食安全部長視訊會議 承諾與各國合作採取數位化及創新政策以維護區域糧食安全</a>」（紐西蘭主辦視訊；永續會轉載農委會稿）</li>
+      <li><strong>2022-08-26 發布／事件同日</strong>（農委會）「<a href="https://ncsd.ndc.gov.tw/Fore/News_detail/323d9c0e-88f5-40cc-95c3-52b5cc3f163f" target="_blank" rel="noopener">泰國舉辦 APEC 糧食安全部長會議 農委會主委陳吉仲與各國部長共商維護區域糧食安全</a>」（第 7 屆視訊；永續會轉載）</li>
+      <li><strong>2023-07-20 發布／事件 2023-07-20～21</strong>（農委會國際處）「<a href="https://eycc.ey.gov.tw/Page/9FAC64F67005E355/337f4399-3700-4fa5-9271-a3cd3639bcb9" target="_blank" rel="noopener">APEC 經濟體與國際組織代表齊聚臺灣 共同推動強化糧食體系、數位化及創新科技以降低糧食損失與浪費</a>」（在臺研討會，17 個經濟體參與；行政院中部聯合服務中心轉載）</li>
+      <li><strong>2023-08-04 發布／事件 2023-08-03</strong>（農業部）「<a href="https://ncsd.ndc.gov.tw/Fore/News_detail/2bd80985-da6d-45a8-9e55-d31f0d4e2db5" target="_blank" rel="noopener">農業部部長陳吉仲赴美參加 APEC 糧食安全部長會議 與各經濟體共同承諾合作強化區域糧食安全</a>」（第 8 屆，美國西雅圖；ATCWG 主席再度連任至 2025 年；永續會轉載）</li>
+      <li><strong>2024-08-19 發布／事件 2024-08-17～18</strong>（農業部）「<a href="https://ncsd.ndc.gov.tw/Fore/News_detail/6f64a258-d391-41ff-b012-6a4e671ce733" target="_blank" rel="noopener">農業部次長胡忠一率團赴秘魯參加 2024 年 APEC 糧食安全部長會議 分享臺灣推動降低糧食損失經驗</a>」（第 9 屆，秘魯特魯希略，通過部長聲明與特魯希略原則；永續會轉載）</li>
+      <li><strong>2025-06-05 發布／事件 2025-06-05～06</strong>（農業部）「<a href="https://kmweb.moa.gov.tw/theme_data.php?theme=news&amp;sub_theme=attention&amp;id=91661" target="_blank" rel="noopener">農業部主辦 2025 APEC「透過包裝創新減少糧損及浪費」會議 16 個 APEC 經濟體在臺共商永續糧食解方</a>」（臺中；農業知識入口網轉載）</li>
+      <li><strong>2025-08-10 發布／事件同日</strong>（農業部國際事務司，文號 9767）「<a href="https://www.moa.gov.tw/theme_data.php?theme=news&amp;sub_theme=agri&amp;id=9859" target="_blank" rel="noopener">我國出席 APEC 第 10 屆「糧食安全部長會議」分享 AI 智慧農業推動成果</a>」（韓國仁川）</li>
+      <li><strong>2026-08-26 發布／事件 2026-08-25</strong>（農業部國際事務司，文號 10073）「<a href="https://www.moa.gov.tw/theme_data.php?theme=news&amp;sub_theme=agri&amp;id=10255" target="_blank" rel="noopener">臺灣在 APEC 分享智慧農業 2.0 成果 以 AI 科技強化區域糧食安全韌性</a>」（第 11 屆，中國大陸杭州）</li>
+    </ul>
+  </details>
+  <details open>
+    <summary>其他國際組織（10 則）：APO、AARDO、WOAH；IPPC、Codex 未查得農業部專門新聞稿</summary>
+    <ul>
+      <li><strong>2021-12-13 刊登／事件 2021-12-06～09</strong>（農委會）「<a href="https://kmweb.moa.gov.tw/theme_data.php?theme=news&amp;sub_theme=attention&amp;id=67424" target="_blank" rel="noopener">我國獲得 AARDO 會員國支持 獲選擔任執行委員及主體基金管理委員</a>」（第 73 屆執委會及第 20 屆會員大會，視訊／印度新德里；農業知識入口網轉載）</li>
+      <li><strong>2024-06-03 發布／事件 2024-06-03～07</strong>（農業部國際事務司）「<a href="https://www.cna.com.tw/postwrite/chi/372802" target="_blank" rel="noopener">睽違五年 亞洲生產力組織（APO）農業專家來臺 聚焦分享智慧蔬菜種植創新技術</a>」（中央社訊息平台轉載農業部稿）</li>
+      <li><strong>2024-11-01 發布／事件 2024-10-27～11-02</strong>（農業部）「<a href="https://ncsd.ndc.gov.tw/Fore/News_detail/16fa4c42-4a91-459a-966c-b7ac2b555010" target="_blank" rel="noopener">亞非農村發展組織會員國官員來臺 學習臺灣推動永續農業發展經驗</a>」（永續會轉載）</li>
+      <li><strong>2025-02-25 發布／事件 2025-02-18～24</strong>（農業部，文號 9656）「<a href="https://kmweb.moa.gov.tw/theme_data.php?theme=news&amp;sub_theme=attention&amp;id=90043" target="_blank" rel="noopener">我國三次連任亞非農村發展組織（AARDO）執行委員國 亞非地區國家對我國多年支持區域農業發展表達肯定</a>」（第 77 屆執委會及第 21 屆會員大會，印度新德里；農業知識入口網 02-26 刊登）</li>
+      <li><strong>2025-03-19 發布／事件 2025-02-20</strong>（農業部／防檢署）「<a href="https://www.aphia.gov.tw/theme_data.php?theme=NewInfoListWS&amp;id=21412" target="_blank" rel="noopener">我國申請「豬瘟非疫國」獲 WOAH 科學委員會建議通過 國際市場拓展將邁大步</a>」</li>
+      <li><strong>2025-05-29 發布／事件同日（年會 05-25～29）</strong>（防檢署，文號 9716）「<a href="https://www.moa.gov.tw/theme_data.php?theme=news&amp;sub_theme=agri&amp;id=9783" target="_blank" rel="noopener">我國獲世界動物衛生組織（WOAH）認定為豬瘟非疫國成為亞洲唯一豬瘟、口蹄疫、非洲豬瘟三大豬病非疫國</a>」（法國巴黎授證）</li>
+      <li><strong>2025-06-03 發布／事件 2025-06-03～06</strong>（農業部國際事務司，文號 9718）「<a href="https://www.moa.gov.tw/theme_data.php?theme=news&amp;sub_theme=agri&amp;id=9787" target="_blank" rel="noopener">我國與亞洲生產力組織（APO）共同辦理「APO 永續智慧水產養殖研習會」推動 AI 應用水產養殖技術升級</a>」（臺南）</li>
+      <li><strong>2025-10-31 發布／事件 2025-10-26～11-01</strong>（農業部國際事務司，文號 9854）「<a href="https://www.moa.gov.tw/theme_data.php?theme=news&amp;sub_theme=agri&amp;id=9967" target="_blank" rel="noopener">AARDO 會員國齊聚台灣 共享我國智慧、韌性、永續農業發展策略與經驗</a>」</li>
+      <li><strong>2026-04-06 發布／事件同日</strong>（農業部）「<a href="https://www.moa.gov.tw/theme_data.php?theme=news&amp;sub_theme=agri&amp;id=10105" target="_blank" rel="noopener">非洲豬瘟防疫成果再獲肯定 臺灣重返亞洲唯一三大豬病非疫國</a>」（WOAH 核可恢復非洲豬瘟自我聲明非疫區；2026-02-21 提交申請）</li>
+      <li><strong>2026-09-02 發布／事件 2026-09-01～04</strong>（農業部，文號 10079）「<a href="https://kmweb.moa.gov.tw/theme_data.php?theme=news&amp;sub_theme=attention&amp;id=100770" target="_blank" rel="noopener">農業部攜手亞洲生產力組織 推動淨零循環農業技術落地</a>」（APO 淨零循環農業科技研習會；農業知識入口網 09-03 刊登）</li>
+      <li><strong>IPPC、Codex</strong>：2021–2026 未查得農業部／防檢署以 IPPC 或 Codex 為主題之專門新聞稿；相關業務以標準追蹤與國內法規轉化為主（見業務八），不捏造稿件。</li>
+    </ul>
+  </details>
+</section>
+
+<section id="calendar">
+  <div class="sec-head"><span class="sec-no">伍</span><h2>全年度例行性業務行事曆</h2></div>
+  <p class="lede">依月份排固定或近固定時點的例行事項，供預先規劃。下表為<strong>慣例時點</strong>（以 2025–2027 年已公告或已舉行的日期校準），實際日期以 WTO 公告為準；部長會議年（MC 年）各委員會節奏常被打亂，例如 2026 年農業委員會首會延至 5 月、TBT 年中會延至 7 月。APEC 農業節奏相對穩定：年初策略小組、SOM1 期間 PPFS、8 月 FSMM 與 ATCWG 年會、11 月領袖會議。</p>
+  <p class="legend">
+    <span><span class="tag plan">可預先規劃</span> 日期大致固定，可排進年度計畫</span>
+    <span><span class="tag watch">常態監測</span> 全年滾動，靠制度化追蹤</span>
+    <span><span class="tag surge">突發因應</span> 無法預排，需備應變流程</span>
+  </p>
+
+  <div class="tbl-wrap">
+  <table class="resp cal">
+    <thead><tr><th>月份</th><th>例行事項（慣例時點）</th><th>主責單位</th><th>需提前準備・建議提前量</th></tr></thead>
+    <tbody>
+      <tr><td>1 月</td>
+        <td data-label="事項"><ul>
+          <li><span class="tag plan">可規劃</span> SSG 年度基準數量公告（財政部年初公告，如 115 年度於 2026-01-09 公告）</li>
+          <li><span class="tag plan">可規劃</span> TRQ 年度核配申請期展開（事先核配品項）</li>
+          <li><span class="tag watch">監測</span> 全年 WTO 通知義務盤點（農業境內支持 DS:1 等）</li>
+          <li><span class="tag plan">可規劃</span> APEC 參與策略小組跨部會會議（外交部召開，如 2026-01-16 第 35 次）；確認本年 APEC 農業優先議題與 FSMM 團長層級</li></ul></td>
+        <td data-label="主責"><a href="https://web.customs.gov.tw/" target="_blank" rel="noopener">關務署</a>、<a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a>、<a href="https://subsite.mofa.gov.tw/igo/News_Content.aspx?n=F29A02A9D36C47F0" target="_blank" rel="noopener">外交部國際組織司</a></td>
+        <td data-label="提前準備">前一年 11–12 月確認 SSG 基準與 TRQ 分配方式；1 月起盯 ePing 新通知</td></tr>
+      <tr><td>2 月</td>
+        <td data-label="事項"><ul>
+          <li><span class="tag plan">可規劃</span> 3 月委員會群（SPS／TBT／農業）立場定稿與 STC 登記</li>
+          <li><span class="tag plan">可規劃</span> 部長會議常落在 2–3 月（MC13：2024-02；MC14：2026-03-26～30），MC 年此時為最後衝刺</li>
+          <li><span class="tag plan">可規劃</span> APEC SOM1 期間 PPFS 全體會議（工作計畫與 FSMM 聲明草案啟動，如 2024-02-24）；ATCWG 年度工作計畫核定</li></ul></td>
+        <td data-label="主責"><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a>、<a href="https://www.aphia.gov.tw" target="_blank" rel="noopener">防檢署</a>、<a href="https://www.ey.gov.tw/otn" target="_blank" rel="noopener">經貿談判辦公室</a></td>
+        <td data-label="提前準備">STC 須於會前至少 11 天書面通知秘書處並告知對方；內部發言稿建議提前 6–8 週啟動</td></tr>
+      <tr><td>3 月</td>
+        <td data-label="事項"><ul>
+          <li><span class="tag plan">可規劃</span> SPS 委員會第 1 次例會（2026：3/11–13 第 94 次；2027 暫定 3/3–5）</li>
+          <li><span class="tag plan">可規劃</span> TBT 委員會第 1 次正式會議（2026：3/4–6 第 98 次；2027：3/17–19）</li>
+          <li><span class="tag plan">可規劃</span> 農業委員會（非 MC 年約 3 月；2027 下次 3/24–25）</li></ul></td>
+        <td data-label="主責"><a href="https://www.aphia.gov.tw" target="_blank" rel="noopener">防檢署</a>、<a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a>、<a href="https://www.mofa.gov.tw/OverseasOffice_Content.aspx?n=168&amp;sms=87&amp;s=168&amp;os=41" target="_blank" rel="noopener">駐 WTO 代表團</a></td>
+        <td data-label="提前準備">三會同月，代表團與國內承辦人力需預先分工；會後 1 週內彙整紀錄與追蹤事項</td></tr>
+      <tr><td>4 月</td>
+        <td data-label="事項"><ul>
+          <li><span class="tag watch">監測</span> 3 月會後雙邊諮商與對方回應追蹤</li>
+          <li><span class="tag plan">可規劃</span> 漁業補貼委員會上半年會議準備（委員會每年至少 2 次）</li>
+          <li><span class="tag plan">可規劃</span> WOAH 年會（5 月底巴黎）與非疫區認定授證準備；APO 在臺研習會籌備（多落在 6 月）</li></ul></td>
+        <td data-label="主責"><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a>、<a href="https://www.fa.gov.tw" target="_blank" rel="noopener">漁業署</a></td>
+        <td data-label="提前準備">補貼通報資料彙整提前 2–3 個月；STC 未獲回應者評估升級選項</td></tr>
+      <tr><td>5 月</td>
+        <td data-label="事項"><ul>
+          <li><span class="tag plan">可規劃</span> 漁業補貼委員會（2026 首屆常會 5/1；首屆會議 2025-12-09）</li>
+          <li><span class="tag plan">可規劃</span> MC 年農業委員會首會可能延至 5 月（2026：5/27–28 第 115 次）</li></ul></td>
+        <td data-label="主責"><a href="https://www.fa.gov.tw" target="_blank" rel="noopener">漁業署</a>、<a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a></td>
+        <td data-label="提前準備">漁業補貼通報審查提問預擬；農業通知（境內支持、市場進入）檢視</td></tr>
+      <tr><td>6 月</td>
+        <td data-label="事項"><ul>
+          <li><span class="tag plan">可規劃</span> SPS 委員會第 2 次例會（2026：6/24–26 第 95 次；2023 年曾延至 7 月）</li>
+          <li><span class="tag plan">可規劃</span> TBT 委員會第 2 次正式會議（慣例 6 月；2026 延至 7/7–10）</li>
+          <li><span class="tag watch">監測</span> SSG 累積進口量年中檢視</li>
+          <li><span class="tag plan">可規劃</span> APO 農業研習會在臺舉辦（2024-06 蔬菜、2025-06 水產養殖）；我國主辦 APEC 降低糧損研討會亦多落在 6–7 月</li></ul></td>
+        <td data-label="主責"><a href="https://www.aphia.gov.tw" target="_blank" rel="noopener">防檢署</a>、<a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a>、<a href="https://web.customs.gov.tw/" target="_blank" rel="noopener">關務署</a></td>
+        <td data-label="提前準備">同 3 月節奏：提前 6–8 週啟動發言與 STC 準備</td></tr>
+      <tr><td>7 月</td>
+        <td data-label="事項"><ul>
+          <li><span class="tag plan">可規劃</span> TBT 年中會延會落點（2026：7/7–10 第 99 次）</li>
+          <li><span class="tag plan">可規劃</span> 次年度 TRQ 核配公告準備（事先核配應於申請日前 60 日公告；116 年度公告見於 2026-07-28）</li>
+          <li><span class="tag plan">可規劃</span> TRQ 分期分配／重分配公告（每期申請日前 21 日）</li></ul></td>
+        <td data-label="主責"><a href="https://web.customs.gov.tw/" target="_blank" rel="noopener">關務署</a>、<a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a></td>
+        <td data-label="提前準備">TRQ 公告內容會商有關機關，建議提前 2 個月定稿</td></tr>
+      <tr><td>8 月</td>
+        <td data-label="事項"><ul>
+          <li><span class="tag watch">監測</span> SSG 進口量加速期監測（下半年觸發機率升高）</li>
+          <li><span class="tag plan">可規劃</span> <strong>APEC 糧食安全部長會議（FSMM，每年 8 月）＋ ATCWG 年會＋ PPFS 會議</strong>：團長發言稿、雙邊會談安排、部長聲明文字協商；會後同日或次日發稿（2021–2026 慣例）</li>
+          <li><span class="tag plan">可規劃</span> 9 月農業委員會與 11 月三會之前置盤點</li></ul></td>
+        <td data-label="主責"><a href="https://web.customs.gov.tw/" target="_blank" rel="noopener">關務署</a>、<a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a></td>
+        <td data-label="提前準備">確認 SSG 接近基準 90% 品項清單與對外說明口徑</td></tr>
+      <tr><td>9 月</td>
+        <td data-label="事項"><ul>
+          <li><span class="tag plan">可規劃</span> 農業委員會（2026：9/24–25 第 116 次；含出口競爭年度專題討論）</li>
+          <li><span class="tag watch">監測</span> SSG 觸發高峰開始（如 2026 年紅豆 9/29 起徵）</li>
+          <li><span class="tag plan">可規劃</span> APO／AARDO 在臺研習活動（2026-09 APO 淨零循環農業研習會、AARDO 專家來臺研習）</li></ul></td>
+        <td data-label="主責"><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a>、<a href="https://web.customs.gov.tw/" target="_blank" rel="noopener">關務署</a></td>
+        <td data-label="提前準備">農業通知提問答覆預擬；SSG 起徵公告即時轉知產業</td></tr>
+      <tr><td>10 月</td>
+        <td data-label="事項"><ul>
+          <li><span class="tag watch">監測</span> SSG 90% 警戒與觸發密集期（2026：柿子、豬腹脅肉 10/29 前後）</li>
+          <li><span class="tag plan">可規劃</span> 漁業補貼委員會下半年會議（2026：10/29 通報首次審查）</li>
+          <li><span class="tag plan">可規劃</span> 11 月三會 STC 登記截止倒數</li>
+          <li><span class="tag plan">可規劃</span> AARDO 會員國高階官員來臺研習（2024、2025 年均 10 月底至 11 月初，約 1 週）</li></ul></td>
+        <td data-label="主責"><a href="https://web.customs.gov.tw/" target="_blank" rel="noopener">關務署</a>、<a href="https://www.fa.gov.tw" target="_blank" rel="noopener">漁業署</a>、<a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a></td>
+        <td data-label="提前準備">SSG 課徵至 12/31，產業溝通與進口商提醒；STC 文件提前 1 個月定稿</td></tr>
+      <tr><td>11 月</td>
+        <td data-label="事項"><ul>
+          <li><span class="tag plan">可規劃</span> SPS 委員會第 3 次例會（2026：11/4–6 第 96 次）</li>
+          <li><span class="tag plan">可規劃</span> TBT 委員會第 3 次正式會議（2026：11/11–13 第 100 次）</li>
+          <li><span class="tag plan">可規劃</span> 農業委員會（2026：11/24–26 第 117 次）</li>
+          <li><span class="tag plan">可規劃</span> APEC 經濟領袖會議（AELM）與雙部長會議（通常 10–11 月）：農業成果納入領袖宣言幕僚作業</li></ul></td>
+        <td data-label="主責"><a href="https://www.aphia.gov.tw" target="_blank" rel="noopener">防檢署</a>、<a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a>、<a href="https://www.mofa.gov.tw/OverseasOffice_Content.aspx?n=168&amp;sms=87&amp;s=168&amp;os=41" target="_blank" rel="noopener">駐 WTO 代表團</a></td>
+        <td data-label="提前準備">全年最忙月份：三會接連，建議 9 月起排定出團與發言分工</td></tr>
+      <tr><td>12 月</td>
+        <td data-label="事項"><ul>
+          <li><span class="tag plan">可規劃</span> 年度總結與次年會議日期確認（各委員會公布次年暫定日程）</li>
+          <li><span class="tag plan">可規劃</span> 農業境內支持等年度通知資料彙整（DS:1 年度通知）</li>
+          <li><span class="tag watch">監測</span> TRQ 未用配額重分配與年底結算；SSG 課徵期間至 12/31 止</li>
+          <li><span class="tag plan">可規劃</span> APEC 非正式資深官員會議（ISOM，12 月）：次年主辦經濟體優先議題確認，農業議題預判</li></ul></td>
+        <td data-label="主責"><a href="https://www.moa.gov.tw/ws.php?id=2514354" target="_blank" rel="noopener">國際事務司</a>、<a href="https://web.customs.gov.tw/" target="_blank" rel="noopener">關務署</a></td>
+        <td data-label="提前準備">次年行事曆與預算人力規劃；通知資料跨單位蒐集提前 3 個月</td></tr>
+    </tbody>
+  </table>
+  </div>
+
+  <div class="points">
+    <div class="point"><h3>全年常態（不分月份）</h3><p>SPS／TBT 通知評論期追蹤：一般通知評論期通常至少 60 天，透過 ePing 平台訂閱與我農產品相關的他國措施，評論須經查詢窗口送出，內部評估建議在評論期前半完成。SSG 累積進口量由海關隨時於網站揭示，達基準 90% 啟動查核程序。</p></div>
+    <div class="point"><h3>隔年節奏</h3><p>部長會議約每 2 年一次：MC12（2022-06，日內瓦）、MC13（2024-02，阿布達比）、MC14（2026-03，雅溫德），MC15 預計 2028 年（待 WTO 確認）。MC 年前 6–12 個月即進入談判衝刺，農業議題立場需提前與經貿談判辦公室對齊。</p></div>
+    <div class="point"><h3>突發因應（無法預排）</h3><p>他國片面禁令（如 2021-09-20 釋迦蓮霧、2023-08-21 芒果）、註冊卡關、貿易壁壘調查啟動等，皆無固定時點。能預先準備的是應變流程、發言模板與跨部會聯絡窗口，見下節清單。</p></div>
+  </div>
+  <p class="src" style="margin-top:16px">節奏依據：<a href="https://www.wto.org/english/news_e/news26_e/sps_04nov26_548_e.htm" target="_blank" rel="noopener">WTO SPS 委員會 2026 年 11 月會議新聞（次會暫定 2027-03-03～05）</a>・<a href="https://www.wto.org/english/tratop_e/tbt_e/11th_triennial_review_e.htm" target="_blank" rel="noopener">TBT 委員會第 11 次三年檢討時程</a>・<a href="https://www.wto.org/english/news_e/news26_e/agri_24sep26_497_e.htm" target="_blank" rel="noopener">農業委員會 2026 年 9 月會議新聞</a>・<a href="https://www.wto.org/english/news_e/news25_e/fish_09dec25_238_e.htm" target="_blank" rel="noopener">漁業補貼委員會首屆會議（2025-12-09）</a>・<a href="https://notifications.wto.org/en/notification-requirements/agriculture" target="_blank" rel="noopener">農業協定通知義務（WTO 通知入口）</a></p>
+</section>
+
+<section id="chief">
+  <div class="sec-head"><span class="sec-no">陸</span><h2>國際組織科科長視角</h2></div>
+  <p class="lede">假設讀者是農業部國際事務司國際組織科科長，以下是需要掌握的邊界、期限、程序與清單。國際事務司分設國際組織科、國際合作科、貿易管理科、國際行銷科四科（農業部官網）；各科細部分工未見於公開<a href="https://law.moa.gov.tw/LawContent.aspx?id=GL001621" target="_blank" rel="noopener">處務規程</a>，<strong>科際邊界與決行層級需依<a href="https://law.moa.gov.tw/LawContent.aspx?id=GL001621" target="_blank" rel="noopener">農業部處務規程</a>與分層負責明細表確認</strong>，下表為依職掌條文與新聞稿實績推估的工作邊界。</p>
+
+  <div class="chief-grid">
+    <div class="card wide">
+      <h3>一、管轄業務邊界（先確認「是不是我的事」）</h3>
+      <div class="tbl-wrap" style="box-shadow:none">
+      <table class="resp">
+        <thead><tr><th>單位</th><th>推估管轄</th><th>與國際組織科的介面</th></tr></thead>
+        <tbody>
+          <tr><td><span class="biz-name">國際組織科（本科）</span></td>
+            <td data-label="管轄">處務規程第 12 條第 1 款「國際組織農業業務之參與、諮商、交流及合作」：WTO 各委員會（SPS／TBT／農業／漁業補貼）農業面立場、STC 登記與發言稿、農業談判追蹤、部長會議農業議題幕僚；APEC FSMM／ATCWG／PPFS 農業議題、APO／AARDO 參與與在臺研習統籌</td>
+            <td data-label="介面">—</td></tr>
+          <tr><td><span class="biz-name">國際合作科</span></td>
+            <td data-label="管轄">雙邊農業合作、國際農業合作規劃督導（第 3 款後段）、駐外農業人員聯繫（第 2 款）</td>
+            <td data-label="介面">雙邊諮商若升級為 WTO 場域議題，移交或共同處理</td></tr>
+          <tr><td><span class="biz-name">貿易管理科</span></td>
+            <td data-label="管轄">農產品進出口貿易政策與管理（第 4 款）、<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=M0020010" target="_blank" rel="noopener">受進口損害救助基金</a>法規（第 6 款）、TRQ／SSG 農業面協調（推估）</td>
+            <td data-label="介面">市場開放承諾（業務五）與本科談判追蹤高度重疊，需事先約定主協辦</td></tr>
+          <tr><td><span class="biz-name">國際行銷科</span></td>
+            <td data-label="管轄">國際行銷、海外市場資訊與通路拓展（第 8、9 款）</td>
+            <td data-label="介面">禁令發生時的外銷分散與拓銷措施由其主導，本科負責 WTO 場域攻防</td></tr>
+          <tr><td><span class="biz-name">防檢署／漁業署</span></td>
+            <td data-label="管轄">檢疫技術與科學證據（防檢署）、漁業補貼與水產品（漁業署）</td>
+            <td data-label="介面">本科彙整立場與發言，技術論述由兩署提供；新聞稿發布機關依議題屬性決定</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p class="warn">雙邊與區域貿易協定農業談判（第 5 款）由哪一科主政、兩岸農業交流（第 7 款）與 WTO 業務的切割，公開資料未明示，接案前先向司內確認，避免與貿易管理科、國際合作科重複或漏接。</p>
+    </div>
+
+    <div class="card">
+      <h3>二、年度例行節奏與關鍵期限</h3>
+      <ul>
+        <li>▸ 3 月、6 月（偶延 7 月）、11 月：SPS 與 TBT 委員會各 3 次；農業委員會約 3–4 次（3、6、9、11 月前後，MC 年移位）。</li>
+        <li>▸ 漁業補貼委員會每年至少 2 次（2026 年 5 月、10 月各一次）。</li>
+        <li>▸ STC 登記：會前至少 11 天書面通知秘書處並告知被關切會員——這是硬期限，內部定稿至少提前 2 週。</li>
+        <li>▸ SPS／TBT 通知評論期通常 60 天：他國新措施的評論窗口錯過即無法補。</li>
+        <li>▸ TRQ 事先核配公告：申請日前 60 日（<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0350053" target="_blank" rel="noopener">關稅配額實施辦法</a>第 5 條）；分期／重分配：21 日前。</li>
+        <li>▸ SSG：年初基準公告、全年監測、90% 警戒、觸發後課徵至 12/31。</li>
+        <li>▸ 部長會議約 2 年一次，MC 年前 6–12 個月進入衝刺期。</li>
+        <li>▸ <strong>APEC 年度節奏</strong>：1 月策略小組跨部會會議、2–3 月 SOM1／PPFS、<strong>8 月 FSMM＋ATCWG 年會</strong>（團長發言與雙邊會談）、10–11 月領袖會議、12 月 ISOM 預判次年議題。</li>
+        <li>▸ 其他組織：WOAH 年會 5 月底、APO 在臺研習多在 6 月或 9 月、AARDO 來臺研習 10–11 月、AARDO 執委會／會員大會約 3 年一屆（下屆約 2028 年）。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>三、委員會發言與 STC 程序</h3>
+      <ol>
+        <li>確認議題屬性：檢疫科學問題走 SPS，註冊／標示／程序走 TBT，市場開放走農業委員會。</li>
+        <li>先雙邊：透過查詢窗口（Enquiry Point）與對方主管機關要求說明與科學證據，留下紀錄。</li>
+        <li>登記 STC：會前至少 11 天書面通知 WTO 秘書處並告知對方會員；新議題與續提議題分開登記。</li>
+        <li>尋求共同支持：聯繫立場相近會員共同發言（2022 年水產品案曾與美、歐盟等共同關切）。</li>
+        <li>發言稿要點：措施事實、違反或牴觸的協定條文、已要求的諮商與對方回應、具體訴求（提出風險評估、恢復輸銷、展開技術對話）。</li>
+        <li>會後：取得對方回應紀錄、更新累計次數、評估是否升級（主席斡旋、<a href="https://www.wto.org/english/docs_e/legal_e/dsu_e.htm" target="_blank" rel="noopener">DSU</a> 諮商）並對外說明。</li>
+      </ol>
+      <p>提醒：STC 無法律拘束力，價值在公開施壓、紀錄留存與累積談判籌碼；對外宣示「不排除爭端解決」前，需先與經貿談判辦公室及貿易署確認策略一致。</p>
+    </div>
+
+    <div class="card">
+      <h3>四、跨部會協調對象</h3>
+      <ul>
+        <li>▸ <strong><a href="https://www.ey.gov.tw/otn" target="_blank" rel="noopener">經貿談判辦公室</a></strong>：談判統籌、部長會議組團、爭端策略與對外發布分工。</li>
+        <li>▸ <strong><a href="https://www.mofa.gov.tw/OverseasOffice_Content.aspx?n=168&amp;sms=87&amp;s=168&amp;os=41" target="_blank" rel="noopener">駐 WTO 代表團</a></strong>：日內瓦現場發言、STC 登記送件、會員動態與情資回報；發言稿須預留時差與翻譯時間。</li>
+        <li>▸ <strong><a href="https://www.trade.gov.tw" target="_blank" rel="noopener">經濟部國際貿易署</a></strong>：整體貿易政策、貿易障礙調查、通知彙整、TBT 整體面。</li>
+        <li>▸ <strong><a href="http://www.fda.gov.tw/tc/" target="_blank" rel="noopener">衛福部食藥署</a></strong>：食品註冊與食品安全面共同立場（2022 年 TBT 九度關切為三部會共同發布）。</li>
+        <li>▸ <strong><a href="https://web.customs.gov.tw/" target="_blank" rel="noopener">財政部關務署</a></strong>：TRQ 核配公告、SSG 監測與起徵公告的農業面協調。</li>
+        <li>▸ <strong><a href="https://www.aphia.gov.tw" target="_blank" rel="noopener">防檢署</a>、<a href="https://www.fa.gov.tw" target="_blank" rel="noopener">漁業署</a></strong>：技術論述與產業影響評估的第一線來源。</li>
+        <li>▸ <strong><a href="https://subsite.mofa.gov.tw/igo/News_Content.aspx?n=F29A02A9D36C47F0" target="_blank" rel="noopener">外交部國際組織司</a></strong>：APEC 整體統籌與資深官員、國際組織會籍維護；FSMM 團長層級與雙邊會談安排須與其對齊。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>五、突發事件應變（他國禁令）</h3>
+      <ul>
+        <li>▸ <strong>0–24 小時</strong>：查證禁令範圍與生效日、受影響品項與輸銷量；通知防檢署／漁業署與行銷科；擬定對外口徑（要求技術諮商、科學證據）。</li>
+        <li>▸ <strong>1 週內</strong>：正式要求雙邊技術對話並設定回應期限（如 2021 年釋迦蓮霧案要求 9/30 前回應）；啟動產銷因應與新聞稿。</li>
+        <li>▸ <strong>1 個月內</strong>：評估下一次 SPS／TBT 例會登記 STC 的時程（注意 11 天期限）；盤點共同支持會員。</li>
+        <li>▸ <strong>委員會週期</strong>：逐次續提 STC 並累計紀錄；對方恢復部分品項時即時對外說明與產業通知。</li>
+        <li>▸ <strong>升級評估</strong>：主席斡旋、<a href="https://www.wto.org/english/docs_e/legal_e/dsu_e.htm" target="_blank" rel="noopener">DSU</a> 諮商的成本效益與跨部會共識，未定案前不輕言提起。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>六、通知義務清單</h3>
+      <ul>
+        <li>▸ <a href="https://www.wto.org/english/docs_e/legal_e/downloads_e/aoa_en.docx" target="_blank" rel="noopener">農業協定</a>：境內支持年度通知（DS:1 及附表）、新增或修正豁免措施通知（DS:2）、市場進入（TRQ 執行情形）、出口競爭相關通知。</li>
+        <li>▸ SPS／TBT：我方新修訂檢疫與技術規範的通知（評論期通常 60 天）；他國通知的評論追蹤（ePing 訂閱）。</li>
+        <li>▸ <a href="https://www.wto.org/english/docs_e/legal_e/fish_e.htm" target="_blank" rel="noopener">漁業補貼協定</a>：補貼通報與委員會審查答覆（2026 年已進行首次通報審查）。</li>
+        <li>▸ 通知逾期或缺漏會在委員會被公開提問，建議建立年度通知行事曆並指定各通知的資料來源單位。</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h3>七、談判議題追蹤清單</h3>
+      <ul>
+        <li>▸ 農業談判：境內支持削減、糧食安全公共儲糧、開發中會員特別防衛機制（SSM）、出口限制、棉花。</li>
+        <li>▸ 漁業補貼第二階段：產能過剩與過度捕撈（OCOF），MC14 決議續談並朝 MC15 提出建議。</li>
+        <li>▸ SPS：MC12 現代化宣言工作計畫、透明化工作小組、第六次檢討後續。</li>
+        <li>▸ TBT：第 11 次三年檢討（2026 年 11 月啟動，2027 年 11 月採認報告）。</li>
+        <li>▸ 雙邊協定對 WTO 承諾的調整（如台美協定 SSG 排除適用）及其先例效果。</li>
+        <li>▸ APEC：2030 年糧食安全路徑圖行動方案進度（我國主導降低糧損）、ATCWG 2026–2030 策略計畫與主席任期、PPFS 職權範圍更新。</li>
+        <li>▸ 標準組織：WOAH 法典修正與非疫地位維持、IPPC ISPM 草案諮商、Codex 農藥殘留與食品添加物標準進度。</li>
+      </ul>
+    </div>
+
+    <div class="card wide">
+      <h3>八、對外溝通與新聞稿時機（依 2021–2026 實績歸納）</h3>
+      <ul>
+        <li>▸ <strong>禁令宣布當日或隔日</strong>：說明因應措施、要求諮商與期限（2021-09-19、2022-08-03、2023-08-21 皆為同日或次日發布）。</li>
+        <li>▸ <strong>委員會發言後</strong>：SPS／TBT 例會提出 STC 後 1–3 日內發布（2021-11-04、2022-03-26）。</li>
+        <li>▸ <strong>累計里程碑或外界質疑時</strong>：以累計次數回應「政府未在 WTO 有所作為」等質疑（2023-04-20、2023-12-22、2023-12-25）。</li>
+        <li>▸ <strong>澄清稿</strong>：數字或事實被誤引時即時澄清，並重申 WTO 立場（2023-12-16）。</li>
+        <li>▸ <strong>制度性成果</strong>：存放接受書、研討會等非爭端事項亦值得發稿，避免對外印象只剩危機因應（2023-12-05、2025-02-21）。</li>
+        <li>▸ <strong>APEC／其他組織例行發稿</strong>：FSMM 會後同日或次日（每年 8 月）、主辦研討會開幕日、WOAH 認定授證日、AARDO 連任與來臺研習、APO 研習會開幕——皆為可預先備稿的正面議題。</li>
+        <li>▸ <strong>不發稿的業務</strong>：部長會議與農業談判由經貿談判辦公室發布，農業部以月報／事紀記載出席；發稿前先確認發布機關分工，避免重複或矛盾。</li>
+        <li>▸ 稿內必備元素：事件日期、例會屆次、累計次數、具體訴求、產業因應措施；原文未提 WTO 的稿件，事後歸檔時應註明（見年表 2023-08-21 芒果稿註記）。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="limits">
+  <div class="sec-head"><span class="sec-no">柒</span><h2>查證限制與資料說明</h2></div>
+  <div class="limits">
+    <ul>
+      <li>新聞稿清單以公開搜尋索引（多組查詢：site:moa.gov.tw／fa.gov.tw／aphia.gov.tw WTO、特定貿易關切、<a href="https://www.wto.org/english/docs_e/legal_e/fish_e.htm" target="_blank" rel="noopener">漁業補貼協定</a>、MC12／MC13／MC14、糧食安全、SSG 等）加官方頁面逐則核對完成。農業部網站歷史新聞稿數量龐大，搜尋引擎未必完整索引，「未查得」僅指本次查詢未檢得，不保證官網無未被索引之稿件；要做到近乎窮盡，需直接爬取農業部、漁業署、防檢署新聞稿列表逐頁篩選。</li>
+      <li>已知 SPS 委員會第 83 次（2022-06-22～24）、第 85 次（2023-03-22～24）例會未查到單獨新聞稿，僅見於累計次數敘述；2024 年後 SPS 例會出席僅見於重要措施月報。</li>
+      <li>防檢局、漁業署新聞稿多統一刊登於 moa.gov.tw 並以「發布機關」欄區分；fa.gov.tw 以 WTO 查詢多為每日輿情摘要，baphiq.gov.tw 未查得 WTO 新聞稿。</li>
+      <li>2023-12-25 一則官方頁未顯示日期欄，日期依同日轉載報導核對；2023-08-21 芒果稿原文未提 WTO，係依同日次長受訪內容列入並註明。</li>
+      <li>事件時間依新聞稿內文與公開紀錄（例會日期、禁令生效日、協定生效日）標示；僅知月份者以「年月」或範圍表示，不推定確切日期。</li>
+      <li>超連結說明：新聞稿標題連至發布機關官方原文，WTO 協定連至 WTO 官網法律文本（農業協定、TBT 協定為官網條文下載檔），國內法規連至全國法規資料庫或主管機關法規共用系統，權責單位名稱連至各機關官網。中國海關總署 248、249 號令與農業知識入口網編譯報導未查得可確認之官方連結，故未附連結；食品輸入查驗相關規定連至食藥署官網法規查詢入口。</li>
+      <li>APEC 與其他國際組織新聞稿以相同方式查核（site:moa.gov.tw APEC／APO／AARDO、site:aphia.gov.tw WOAH 等多組查詢）：APEC 查得 8 則、APO 3 則、AARDO 4 則、WOAH 3 則；IPPC、Codex 未查得農業部專門新聞稿（「未查得」不等於不存在）。部分農業部原稿未被搜尋索引，連結改用行政院國家永續發展委員會、農業知識入口網、中央社訊息平台轉載之農業部稿並已註明；ATCWG／PPFS 單獨新聞稿未查得，出席情形見 FSMM 稿與重要措施月報。</li>
+      <li>行事曆為慣例時點整理，實際會議日期以 WTO 公告為準；權責角色（主責／協辦／執行）為整理判斷，正式分工以各機關組織法規、處務規程與分層負責明細表為準。</li>
+    </ul>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>資料來源：<a href="https://www.moa.gov.tw" target="_blank" rel="noopener">農業部全球資訊網</a>（moa.gov.tw）、<a href="https://www.fa.gov.tw" target="_blank" rel="noopener">漁業署</a>（fa.gov.tw）、<a href="https://www.aphia.gov.tw" target="_blank" rel="noopener">防檢署</a>（aphia.gov.tw）官方新聞稿與月報；<a href="https://www.wto.org/english/docs_e/legal_e/final_e.htm" target="_blank" rel="noopener">WTO 官網法律文本</a>、委員會新聞與會議紀錄；APEC 官網（ATCWG／PPFS）、行政院國家永續發展委員會與農業知識入口網轉載之農業部稿；<a href="https://law.moj.gov.tw/Law/LawSearchLaw.aspx?TY=04011001" target="_blank" rel="noopener">全國法規資料庫</a>與各機關組織法規。整理期間 2021-01-01 至 2026-12-29。</p>
+    <p>本頁為整理性質之參考資料，非農業部官方發布；業務分工與會議日期請以官方公告為準。</p>
+  </div>
+</footer>
+
+<script>
+var BIZ = {1:"一、爭端因應",2:"二、SPS 能力建構",3:"三、技術性障礙",4:"四、漁業補貼",5:"五、市場開放承諾",6:"六、會議與談判"};
+var DATA = [
+{d:"2021-09-19",ev:"2021-09-20",evLabel:"2021-09-20 中國暫停釋迦、蓮霧輸入生效",biz:1,org:"動植物防疫檢疫局（文號 8806）",
+ title:"因應中國大陸片面暫停我國釋迦及蓮霧輸入 農委會採取相關措施保障農民權益　並將提WTO爭端解決",
+ url:"https://www.MOA.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=8497",
+ note:"農委會要求諮商，表明 9/30 前未獲正面回應將依 WTO 規範提出爭端解決控訴，並備 10 億元因應。"},
+{d:"2021-09-20",ev:"2021-09-20",evLabel:"2021-09-20 禁令生效日；此前已 9 度要求技術性對話，期限 9/30",biz:1,org:"動植物防疫檢疫局（文號 8807）",
+ title:"農委會回應要求中國大陸依國際規範取消釋迦及蓮霧輸入禁令並於9月30日前展開技術性對話 另啟動內外銷強化措施及產業座談捍衛農民權益",
+ url:"https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=8498",
+ note:"重申 9/30 前未展開對話將循 WTO 管道解決。"},
+{d:"2021-11-04",ev:"2021-11-03",evLabel:"2021-11-03～05 SPS 委員會第 81 次例會（鳳梨禁令自 2021-03-01）",biz:1,org:"動植物防疫檢疫局（文號 8843）",
+ title:"為解決中國暫停我國鮮果輸銷問題 我國於WTO/SPS委員會對中國提出特定貿易關切 要求中方儘速展開技術性對話",
+ url:"https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=8546",
+ note:"駐 WTO 代表羅昌發就鳳梨、釋迦、蓮霧首度提出特定貿易關切（STC），要求依 SPS 協定恢復輸銷；中方未正面回應諮商要求。"},
+{d:"2022-03-26",ev:"2022-03-23",evLabel:"2022-03-23～25 SPS 委員會第 82 次例會",biz:1,org:"動植物防疫檢疫局（文號 8937）",
+ title:"我國於WTO/SPS委員會再次關切中國暫停我國鮮果輸銷 要求中方提出科學證據 並儘速對話諮商",
+ url:"https://www.MOA.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=8668",
+ note:"再度提出 STC，要求中國提供鑑定與風險分析報告。"},
+{d:"2022-07-01",ev:"2022-07-01",evLabel:"2022 年 6 月底～7 月初 澳門以包裝檢出 COVID-19 暫停芒果進口一週",biz:1,org:"動植物防疫檢疫局",
+ title:"針對澳門媒體報導暫停我國某廠商相同來源芒果的進口一周，防檢局回應說明",
+ url:"https://kmweb.moa.gov.tw/knowledgebase.php?id=416461",
+ note:"防檢局指無科學證據顯示病毒經水果傳人，並引 WTO/SPS 委員會多國對中國同類措施之關切。"},
+{d:"2022-07-03",ev:"2022-07-03",evLabel:"2022-07-03 前後 澳門再度暫停芒果進口一週",biz:1,org:"動植物防疫檢疫局",
+ title:"針對澳門媒體再度報導暫停我國某廠商相同來源芒果的進口一周，防檢局回應說明",
+ url:"https://kmweb.moa.gov.tw/knowledgebase.php?func=&type=12717&keyword=&id=416462",
+ note:"同上事件之再度說明；中央社同日報導稱農委會發布新聞稿。"},
+{d:"2022-08-03",ev:"2022-08-03",evLabel:"2022-08-03 中國暫停柑橘類、冰鮮白帶魚、冷凍竹筴魚（石斑魚已自 2022-06-13 暫停）",biz:1,org:"農委會國際處（文號 8998）",
+ title:"針對中國大陸違反國際規範對臺灣柑橘與水產品實施進口禁令 政府將全力確保農漁民權益不會受到影響",
+ url:"https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=8765",
+ note:"農委會稱明顯違反 WTO 規範，不排除訴諸 WTO 爭端解決。"},
+{d:"2022-08-05",ev:"2022-06-22",evLabel:"2021-11 至 2022-06 SPS 三度 STC（第 81、82、83 次例會；第 83 次為 2022-06-22～24）",biz:1,org:"農委會國際處（文號 9000）",
+ title:"中國大陸不顧國際規範多次暫停我國部分農漁產品進口 農委會積極採取因應措施並取得顯著成果",
+ url:"https://www.MOA.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=8768",
+ note:"回應在野黨團記者會；第 83 次例會未查到單獨新聞稿。不排除爭端解決控訴。"},
+{d:"2022-12-09",ev:"2022-12-09",evLabel:"2022 年 12 月上旬 中國以註冊資訊不完整暫停水產品等輸銷（248、249 號令 2022-01-01 施行）",biz:3,org:"漁業署（文號 9094）",
+ title:"針對我國水產品輸中註冊暫停輸銷協助程序補件並同步啟動產銷因應措施 保障我國水產品貿易權益",
+ url:"https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=8896",
+ note:"稱我與美、歐盟等會員已在 WTO/TBT 委員會 9 次就中國食品企業註冊規定提出 STC。"},
+{d:"2022-12-13",ev:"2022-11-09",evLabel:"SPS 第 81～84 次例會四度 STC（第 84 次 2022-11-09～11）；TBT 九度 STC",biz:1,org:"動植物防疫檢疫局（文號 9098）",
+ title:"中國禁止我國農漁產品輸銷違反國際規範，我國已多次在WTO SPS 及 TBT委員會申訴",
+ url:"https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=8900",
+ note:"要求中國提出鑑定與風險評估報告、恢復鳳梨／釋迦／蓮霧／柑橘類輸銷。"},
+{d:"2022-12-14",ev:"2022-11-01",evLabel:"TBT 第 80 次（2020-02）至第 88 次（2022-11）例會九度 STC",biz:3,org:"農委會國際處（文號 9100）",
+ title:"針對「中國進口食品境外生產企業註冊管理規定」 我國已九度在WTO/TBT委員會提出特定貿易關切",
+ url:"https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=8902",
+ note:"經濟部、衛福部、農委會共同重申，要求改正對臺不公平待遇；附 STC 發言摘要表。"},
+{d:"2023-03-15",ev:"2023-03-15",evLabel:"2023 年 3 月中旬 中國恢復冰鮮白帶魚、冷凍竹筴魚進口（暫停自 2022-08-03）",biz:1,org:"漁業署（文號 9154）",
+ title:"樂見中國符合國際規範 外銷漁產品往高端市場邁進",
+ url:"https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=8986",
+ note:"回顧我曾與美、澳、印等會員在 WTO/SPS 委員會共同提出 STC。"},
+{d:"2023-04-12",ev:"2023-04-12",evLabel:"2023-04-12 中國商務部宣布對臺貿易壁壘調查",biz:5,org:"農委會國際處（文號 9175）",
+ title:"考量我國農民利益和農產品防檢疫及安全 保留部分項目進口",
+ url:"https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=9012",
+ note:"稱兩岸入會 WTO 時未就市場開放協商，故保留部分中國農產品進口管制。"},
+{d:"2023-04-20",ev:"2023-03-22",evLabel:"SPS 五度（2021-11 至 2023-03，第 85 次 2023-03-22～24）；TBT 十度（2020-02 至 2023-03）",biz:1,org:"農委會國際處（文號 9178）",
+ title:"農委會不接受惡意扭曲 已針對中國大陸限制我國農漁產品進口多次在WTO提出特定貿易關切",
+ url:"https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=9017",
+ note:"均未獲正面回應；駁斥「政府未在 WTO 有所作為」。"},
+{d:"2023-04-27",ev:"2023-04-12",evLabel:"2023-04-12 貿易壁壘調查啟動後之因應",biz:5,org:"農委會國際處（文號 9179）",
+ title:"針對中國大陸對我國展開貿易壁壘調查 農委會將確保可能受影響農產品的生產與維護農民收益",
+ url:"https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=9019",
+ note:"管制中國農產品 1,066 項中約 200 餘項可能受影響；將配合經貿談判辦公室等在 WTO 架構下與中方協商。"},
+{d:"2023-08-21",ev:"2023-08-21",evLabel:"2023-08-21 中國以檢出介殼蟲即日起暫停臺灣芒果輸入",biz:1,org:"農業部國際事務司",
+ title:"中國大陸片面宣布暫停臺灣芒果輸入　農業部採取具體措施捍衛農民收益",
+ url:"https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=9128",
+ note:"註：新聞稿原文未出現「WTO」字樣；同日農業部次長陳駿季受訪表示，若中國不回兩岸平台討論，將在 WTO/SPS 委員會提出 STC（中央社報導）。"},
+{d:"2023-12-05",ev:"2023-12-05",evLabel:"2023-12-05～07 WTO／SPS 協定國家研討會",biz:2,org:"動植物防疫檢疫署",
+ title:"農業部動植物防疫檢疫署辦理「2023 年 WTO／SPS 協定國家研討會」　深化我國執行 WTO／SPS 協定能力、促進農產品及食品國際貿易安全",
+ url:"https://www.aphia.gov.tw/theme_data.php?theme=NewInfoListWS&id=21162",
+ note:"邀請 WTO 秘書處官員來臺授課，內容含 SPS 協定、通知預警、爭端案例及 MC12 SPS 現代化宣言。"},
+{d:"2023-12-16",ev:"2023-12-16",evLabel:"貿易壁壘調查（2023-04-12 啟動）年底攻防",biz:5,org:"農業部國際事務司（文號 9386）",
+ title:"（澄清稿）農業部嚴正駁斥逾800多項農產品受中國貿易壁壘調查影響",
+ url:"https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=9293",
+ note:"指中國片面貿易壁壘調查違反 WTO 機制與規範，未完成諮商前仍管制部分中國農產品，並依 WTO 規範以關稅、關稅配額、特別防衛措施保護產業。"},
+{d:"2023-12-22",ev:"2023-11-15",evLabel:"SPS 七度至第 87 次例會（2023-11-15～17）；TBT 十二度（至 2023-11）",biz:1,org:"農業部國際事務司（文號 9393）",
+ title:"已多次於WTO針對中國大陸限制我國農漁產品進口提出特定貿易關切 多元分散外銷市場降低單一依賴 維護我農漁民權益",
+ url:"https://www.MOA.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=9301",
+ note:"中方始終未正面回應。"},
+{d:"2023-12-25",ev:"2023-11-15",evLabel:"SPS／TBT 累計關切（至 2023-11）之重申",biz:1,org:"農業部",
+ title:"勿以片段統計數字抹滅農業部與農漁民的努力　臺灣農產外銷成功轉骨有目共睹",
+ url:"https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=9302",
+ note:"回應副總統候選人質疑；重申多次透過 WTO SPS、TBT 委員會提出 STC。註：官方頁擷取未顯示日期欄，日期依同日轉載報導核對。"},
+{d:"2025-02-21",ev:"2025-02-18",evLabel:"2025-02-18 存放接受書（瑞士時間）；協定嗣於 2025-09-15 生效",biz:4,org:"農業部漁業署",
+ title:"漁業補貼協定接受書存放WTO秘書處　實踐我為漁業永續意向",
+ url:"https://www.fa.gov.tw/view.php?theme=Press_release&subtheme=&id=2097&print=Y",
+ note:"經總統簽署批准，由駐 WTO 代表羅昌發遞交 WTO 秘書長，臺灣成為第 90 個存放會員；協定禁止補貼 IUU 漁業及針對過漁魚群之漁業。"},
+{d:"2026-04-02",ev:"2026-04-02",evLabel:"台美對等貿易協定農業承諾說明（SSG 制度源自入會承諾）",biz:5,org:"農業部國際事務司（文號 9949）",
+ title:"政府已在台美對等貿易協定爭取我農業最有利條件 對美國農產品排除課徵SSG關稅不會影響我產業發展",
+ url:"https://www.moa.gov.tw/theme_data.php?theme=news&sub_theme=agri&id=10099",
+ note:"我國依加入 WTO 承諾對雞肉、稻米等 14 項農產品實施特別防衛措施（SSG）；台美對等貿易協定（ART）承諾不對美國農產品加徵 SSG，但對其他國家 SSG 與關稅配額制度維持，評估影響有限。"}
+];
+
+var state = {sort:"event", year:"", biz:"", q:""};
+var box = document.getElementById("tlBox");
+var countEl = document.getElementById("resultCount");
+
+function esc(s){ return s.replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+
+function render(){
+  var rows = DATA.filter(function(r){
+    if(state.year && r.d.slice(0,4) !== state.year) return false;
+    if(state.biz && String(r.biz) !== state.biz) return false;
+    if(state.q){
+      var hay = (r.title+" "+r.org+" "+r.evLabel+" "+r.note+" "+BIZ[r.biz]).toLowerCase();
+      if(hay.indexOf(state.q.toLowerCase()) === -1) return false;
+    }
+    return true;
+  });
+  rows.sort(function(a,b){
+    var ka = state.sort==="event" ? a.ev : a.d;
+    var kb = state.sort==="event" ? b.ev : b.d;
+    if(ka < kb) return -1; if(ka > kb) return 1;
+    return a.d < b.d ? -1 : 1;
+  });
+  countEl.textContent = "顯示 " + rows.length + " 則（共 22 則）" +
+    (state.year==="2024" ? "——2024 年未查得農業部或所屬機關內文明確提及 WTO 的新聞稿，MC13 出席僅見於重要措施月報。" : "");
+  if(!rows.length){
+    box.innerHTML = '<div class="empty">沒有符合條件的新聞稿。請調整年份、業務或搜尋關鍵字。</div>';
+    return;
+  }
+  var html = "", lastYear = "";
+  rows.forEach(function(r){
+    var y = (state.sort==="event" ? r.ev : r.d).slice(0,4);
+    if(y !== lastYear){ if(lastYear) html += "</ul>"; html += '<div class="year-band">'+y+' 年</div><ul class="tl">'; lastYear = y; }
+    html += "<li>"
+      + '<div><span class="ev">事件：'+esc(r.evLabel)+'</span></div>'
+      + '<div class="title"><a href="'+esc(r.url)+'" target="_blank" rel="noopener">'+esc(r.title)+"</a></div>"
+      + '<div class="meta">發布日期 '+r.d+"｜"+esc(r.org)+'｜<span class="pill">'+BIZ[r.biz]+"</span></div>"
+      + '<p class="note">'+esc(r.note)+"</p>"
+      + "</li>";
+  });
+  html += "</ul>";
+  box.innerHTML = html;
+}
+
+var btnE = document.getElementById("sortEvent"), btnP = document.getElementById("sortPub");
+function setSort(s){
+  state.sort = s;
+  btnE.setAttribute("aria-pressed", s==="event" ? "true" : "false");
+  btnP.setAttribute("aria-pressed", s==="pub" ? "true" : "false");
+  render();
+}
+btnE.addEventListener("click", function(){ setSort("event"); });
+btnP.addEventListener("click", function(){ setSort("pub"); });
+document.getElementById("yearSel").addEventListener("change", function(e){ state.year = e.target.value; render(); });
+document.getElementById("bizSel").addEventListener("change", function(e){ state.biz = e.target.value; render(); });
+document.getElementById("q").addEventListener("input", function(e){ state.q = e.target.value.trim(); render(); });
+render();
+</script>
+</body>
+</html>
